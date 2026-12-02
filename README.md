@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -20,7 +20,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
-- 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
+- 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 74 projects
 - 📚 [Strategy research papers](#strategy-research-papers) — 113 papers
 - 🧭 [Methodology & caveats](#methodology--caveats)
 - 🤝 [Contributing](#contributing)
@@ -885,6 +885,7 @@ SEC filings, valuation, transcripts, ownership, market-data SDKs, tick storage, 
 | [**py-fmpapi**](https://github.com/tidy-finance/py-fmpapi) | 5 | Python | 🟢 | Polars-native (rather than pandas) financial data workflows, useful for performance-sensitive fundamentals pipelines. |
 | [**SiftingIO Python SDK**](https://github.com/SiftingIO/sdk-python) | 2 | Python | 🟢 | Reading market prices and historical bars into Python notebooks, research scripts and application pipelines using a documented client. |
 | [**fmp-wrapper**](https://github.com/cccdenhart/fmp-wrapper) | 0 | Python | 🟠 | Minimal, easy-to-read reference implementation if you want to write your own FMP client from scratch. |
+| [**Adanos Python SDK**](https://github.com/adanos-software/adanos-python-sdk) | 0 | Python | 🟢 | Adding source-specific sentiment and attention metrics to Python research notebooks and applications. |
 
 ### Tick & time-series storage
 

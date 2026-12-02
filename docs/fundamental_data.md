@@ -330,6 +330,12 @@ One of the earlier simple Python wrappers for the Financial Modeling Prep API, r
 ✅ *Good at:* Minimal, easy-to-read reference implementation if you want to write your own FMP client from scratch.  
 ⚠️ *Limitations:* Unmaintained since 2020; superseded by fmp-data and py-fmpapi.
 
+**[Adanos Python SDK](https://github.com/adanos-software/adanos-python-sdk)** · Python · ★ 0 · last push 2026-11-29  
+The official MIT-licensed Python client for the hosted [Adanos Market Sentiment API](https://api.adanos.com/docs) is published on PyPI as `adanos`. It supports stock sentiment and activity from Reddit, X, financial news and Polymarket, and crypto sentiment from Reddit. Synchronous and asynchronous methods retrieve ticker summaries, trending assets, comparisons and market-wide sentiment.
+
+✅ *Good at:* Adding source-specific sentiment and attention metrics to Python research notebooks and applications.  
+⚠️ *Limitations:* The hosted API requires an API key and has plan-dependent quotas and historical lookback; it is not an equity price-bar feed.
+
 </details>
 
 ## Tick & time-series storage

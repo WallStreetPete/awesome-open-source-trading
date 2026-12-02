@@ -8498,5 +8498,25 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "Adanos Python SDK",
+    "url": "https://github.com/adanos-software/adanos-python-sdk",
+    "section": "fundamental_data",
+    "category": "market-data-sdk",
+    "subcategory": "stock and crypto sentiment REST client",
+    "language": "Python",
+    "stars": 0,
+    "last_push": "2026-11-29",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "The official MIT-licensed Python client for the hosted [Adanos Market Sentiment API](https://api.adanos.com/docs) is published on PyPI as `adanos`. It supports stock sentiment and activity from Reddit, X, financial news and Polymarket, and crypto sentiment from Reddit. Synchronous and asynchronous methods retrieve ticker summaries, trending assets, comparisons and market-wide sentiment.",
+    "good_at": "Adding source-specific sentiment and attention metrics to Python research notebooks and applications.",
+    "limitations": "The hosted API requires an API key and has plan-dependent quotas and historical lookback; it is not an equity price-bar feed.",
+    "sources": [
+      "https://github.com/adanos-software/adanos-python-sdk",
+      "https://pypi.org/project/adanos/",
+      "https://api.adanos.com/docs"
+    ]
   }
 ]
