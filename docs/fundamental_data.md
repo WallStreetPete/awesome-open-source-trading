@@ -92,6 +92,12 @@ A newer (2026) open-source engine that converts SEC quarterly filings into model
 ✅ *Good at:* Producing analyst-ready Excel financial statements directly from raw XBRL, including the tricky Q4-by-subtraction calculation.  
 ⚠️ *Limitations:* Very new project with minimal community adoption/testing so far.
 
+**[sec-edgar-filings-10k-8k-mcp](https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp)** · TypeScript · ★ 0 · last push 2026-12-02  
+Open-source TypeScript Model Context Protocol (MCP) server deployed on Cloudflare Workers that gives AI agents direct access to live SEC EDGAR 10-K, 10-Q, 8-K, and Form 4 filings alongside structured XBRL company facts and full-text search. It wraps official SEC EDGAR JSON APIs with compliant User-Agent handling and zero API key setup, exposing ready-to-call tools over Streamable HTTP for Claude, Cursor, ChatGPT, and custom trading research agents.
+
+✅ *Good at:* Zero-signup, live programmatic retrieval of SEC EDGAR filings, insider Form 4 trades, and XBRL financial metrics directly inside LLM research workflows.  
+⚠️ *Limitations:* Covers U.S. SEC-reporting issuers only and inherits upstream SEC EDGAR rate limits and filing publication timing.
+
 </details>
 
 ## Valuation
