@@ -8498,5 +8498,24 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "sec-edgar-filings-10k-8k-mcp",
+    "url": "https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp",
+    "section": "fundamental_data",
+    "category": "sec-filings",
+    "subcategory": "hosted MCP server for SEC EDGAR filings and XBRL",
+    "language": "TypeScript",
+    "stars": 0,
+    "last_push": "2026-12-02",
+    "license": "MIT",
+    "maintained": true,
+    "explainer": "Open-source TypeScript Model Context Protocol (MCP) server deployed on Cloudflare Workers that gives AI agents direct access to live SEC EDGAR 10-K, 10-Q, 8-K, and Form 4 filings alongside structured XBRL company facts and full-text search. It wraps official SEC EDGAR JSON APIs with compliant User-Agent handling and zero API key setup, exposing ready-to-call tools over Streamable HTTP for Claude, Cursor, ChatGPT, and custom trading research agents.",
+    "good_at": "Zero-signup, live programmatic retrieval of SEC EDGAR filings, insider Form 4 trades, and XBRL financial metrics directly inside LLM research workflows.",
+    "limitations": "Covers U.S. SEC-reporting issuers only and inherits upstream SEC EDGAR rate limits and filing publication timing.",
+    "sources": [
+      "https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp",
+      "https://www.mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/"
+    ]
   }
 ]
