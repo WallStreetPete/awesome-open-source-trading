@@ -8324,6 +8324,26 @@
     ]
   },
   {
+    "name": "Arb-Inc All-in-Dex",
+    "url": "https://github.com/arbincept/Arb-Inc-All-in-Dex",
+    "section": "live_trading",
+    "category": "execution-oms",
+    "subcategory": "dex-aggregator-execution",
+    "language": "TypeScript",
+    "stars": 8,
+    "last_push": "2026-12-05",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "Arb-Inc All-in-Dex is an open-source, non-custodial web interface for executing token swaps, EIP-712 signed limit orders, and cross-chain bridges on BNB Smart Chain. Built with Next.js, React, TypeScript, ethers, and Web3-Onboard, it routes spot swaps through the KyberSwap Aggregator REST API, manages off-chain signed and on-chain settled limit orders via KyberSwap contracts, and embeds Mayan Finance for EVM-to-Solana bridging. All transactions are signed client-side by the user wallet with no server-side custody or hot signers. The repository also includes unit tests for financial math, slippage bounds, address validation, and RPC failover.",
+    "good_at": "Non-custodial spot swap routing, limit-order creation and cancellation, and cross-chain bridging on BNB Smart Chain from an auditable Next.js codebase.",
+    "limitations": "Swap routing and limit-order execution rely on KyberSwap liquidity and APIs, aggregated swaps apply a 0.5% protocol fee, and trading is focused on BNB Smart Chain rather than multi-asset or CEX execution.",
+    "sources": [
+      "https://github.com/arbincept/Arb-Inc-All-in-Dex",
+      "https://arbitrage-inc.exchange",
+      "https://defillama.com/protocol/arbitrage-inc"
+    ]
+  },
+  {
     "name": "matching-engine",
     "url": "https://github.com/rekurt/matching-engine",
     "section": "live_trading",
