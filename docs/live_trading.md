@@ -298,6 +298,12 @@ A backend REST API for orchestrating multiple Hummingbot instances -- deploying,
 ✅ *Good at:* Centralized management/monitoring of many Hummingbot instances, useful for running several strategies or markets in parallel.  
 ⚠️ *Limitations:* Tied to the Hummingbot ecosystem specifically.
 
+**[Arb-Inc All-in-Dex](https://github.com/arbincept/Arb-Inc-All-in-Dex)** · TypeScript · ★ 8 · last push 2026-12-05  
+Arb-Inc All-in-Dex is an open-source, non-custodial web interface for executing token swaps, EIP-712 signed limit orders, and cross-chain bridges on BNB Smart Chain. Built with Next.js, React, TypeScript, ethers, and Web3-Onboard, it routes spot swaps through the KyberSwap Aggregator REST API, manages off-chain signed and on-chain settled limit orders via KyberSwap contracts, and embeds Mayan Finance for EVM-to-Solana bridging. All transactions are signed client-side by the user wallet with no server-side custody or hot signers. The repository also includes unit tests for financial math, slippage bounds, address validation, and RPC failover.
+
+✅ *Good at:* Non-custodial spot swap routing, limit-order creation and cancellation, and cross-chain bridging on BNB Smart Chain from an auditable Next.js codebase.  
+⚠️ *Limitations:* Swap routing and limit-order execution rely on KyberSwap liquidity and APIs, aggregated swaps apply a 0.5% protocol fee, and trading is focused on BNB Smart Chain rather than multi-asset or CEX execution.
+
 **[matching-engine](https://github.com/rekurt/matching-engine)** · Rust · ★ 1 · last push 2026-10-10  
 A single-node Rust service for matching spot orders with price-time priority. Prices and quantities use fixed-point arithmetic, and clients connect through a binary protocol over TCP or Unix domain sockets. Optional write-ahead logging, snapshots and recovery retain matching decisions when persistence is enabled. The source-only v0.1.0 release includes a Go client, integration examples and operations documentation. Metadata for this entry was checked on October 13, 2026.
 
