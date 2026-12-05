@@ -659,6 +659,12 @@ tidyquant bridges financial analysis and the tidyverse, bringing together market
 ✅ *Good at:* Best for R users who want financial data retrieval and standard performance analytics in an idiomatic, pipe-friendly tidyverse workflow.  
 ⚠️ *Limitations:* Not a backtesting engine itself; it's a data/analytics convenience layer that still needs quantstrat or custom logic for actual strategy simulation.
 
+**[market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker)** · TypeScript · ★ 5 · last push 2026-12-05  
+market-data-sanity-checker validates OHLCV, dividend, split and fundamentals data before it is used for research. It flags unadjusted splits and dividends, gaps, price spikes, stale bars and currency mismatches, and explains each finding with the evidence behind it. Every report gets a 0-100 score and a block, flag or review recommendation. It runs as a CLI, a TypeScript SDK or a GitHub Action, so a data pipeline can fail on bad data.
+
+✅ *Good at:* Catching data errors such as unadjusted corporate actions before they turn into fake signals in a backtest, and gating data updates in CI.  
+⚠️ *Limitations:* It checks data you already have and does not download or correct prices itself.
+
 **[Backtest Doctor](https://github.com/suguobin2021/backtest-doctor)** · Python · ★ 0 · last push 2026-11-03  
 Backtest Doctor is a Python command-line tool for offline structural audits of exported OHLCV and trade-summary CSVs. It checks candle geometry, duplicate or inconsistent timestamps, declared signal-to-fill ordering, and sensitivity of reported trade returns to additional hypothetical transaction costs. Reports contain aggregate JSON or self-contained HTML findings, and the package has no runtime dependencies. Its experimental CSV adapters accept limited settled-trade summaries from backtesting.py, vectorbt and a manually prepared Freqtrade subset; it does not run those engines.
 
