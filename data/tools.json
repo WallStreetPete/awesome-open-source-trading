@@ -8441,6 +8441,26 @@
     ]
   },
   {
+    "name": "market-data-sanity-checker",
+    "url": "https://github.com/pacocartones/market-data-sanity-checker",
+    "section": "backtesting",
+    "category": "data-tooling",
+    "subcategory": "pre-research market-data validation",
+    "language": "TypeScript",
+    "stars": 5,
+    "last_push": "2026-12-05",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "market-data-sanity-checker validates OHLCV, dividend, split and fundamentals data before it is used for research. It flags unadjusted splits and dividends, gaps, price spikes, stale bars and currency mismatches, and explains each finding with the evidence behind it. Every report gets a 0-100 score and a block, flag or review recommendation. It runs as a CLI, a TypeScript SDK or a GitHub Action, so a data pipeline can fail on bad data.",
+    "good_at": "Catching data errors such as unadjusted corporate actions before they turn into fake signals in a backtest, and gating data updates in CI.",
+    "limitations": "It checks data you already have and does not download or correct prices itself.",
+    "sources": [
+      "https://github.com/pacocartones/market-data-sanity-checker",
+      "https://github.com/pacocartones/market-data-sanity-checker/releases/tag/v1.10.0",
+      "https://www.npmjs.com/package/market-data-sanity-checker"
+    ]
+  },
+  {
     "name": "SiftingIO Python SDK",
     "url": "https://github.com/SiftingIO/sdk-python",
     "section": "fundamental_data",
