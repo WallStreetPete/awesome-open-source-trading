@@ -228,6 +228,12 @@ A type-safe TypeScript client wrapping Polymarket's Gamma API (the read-oriented
 ✅ *Good at:* Typed, ergonomic access to Polymarket's Gamma metadata API for TypeScript projects.  
 ⚠️ *Limitations:* Covers only the read-only Gamma API, not CLOB trading.
 
+**[polymarket-paper-trading (Fera Terra)](https://github.com/FeraTerra/polymarket-paper-trading)** · Python · ★ 0 · last push 2026-12-06  
+MIT-licensed Polymarket paper-trading and L3 price-time (FIFO) order-book replay starter for py-clob-client bots, paired with an MIT-licensed MCP server (FeraTerra/mcp-server-feraterra). Runs a local localhost:8085 CLOB wire proxy that enforces ERC-1155 conditional token splits, $0.001 tick queues, quadratic p(1-p) taker fees, and configurable cancel-latency snipe diagnostics alongside a parallel naive paper fill tracker.
+
+✅ *Good at:* Testing py-clob-client market-making bots against L3 queue priority, conditional-token inventory rules, and cancel-window adverse selection locally without touching live funds.  
+⚠️ *Limitations:* The starter scripts, recorded .trace.jsonl tapes, and MCP server are MIT open source, while the underlying prebuilt feraterra C++23 engine wheel is proprietary (free Hobby tier for single-market shadow and trace replay; paid plans for multi-market chaos packs and CI gates).
+
 </details>
 
 ## Cross-venue & unified SDKs
