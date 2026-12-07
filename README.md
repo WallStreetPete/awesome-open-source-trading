@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -17,7 +17,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 
 - 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
-- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
+- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 84 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
 - 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
@@ -417,6 +417,7 @@ markets” libraries (**pmxt**, **dr-manhattan**) now fill the gap.
 | [**OctoBot-Prediction-Market**](https://github.com/Drakkar-Software/OctoBot-Prediction-Market) | 114 | Python | 🟢 | Leverages a mature, established bot framework (OctoBot) rather than a from-scratch implementation. |
 | [**polymarket-subgraph-analytics**](https://github.com/PaulieB14/polymarket-subgraph-analytics) | 54 | unknown | 🟢 | Practical worked queries/patterns for extracting insights from Polymarket's subgraph data. |
 | [**polymarket-gamma (TypeScript)**](https://github.com/0xJord4n/polymarket-gamma) | 12 | TypeScript | 🟢 | Typed, ergonomic access to Polymarket's Gamma metadata API for TypeScript projects. |
+| [**polymarket-paper-trading (Fera Terra)**](https://github.com/FeraTerra/polymarket-paper-trading) | 0 | Python | 🟢 | Testing py-clob-client market-making bots against L3 queue priority, conditional-token inventory rules, and cancel-window adverse selection locally without touching live funds. |
 
 ### Cross-venue & unified SDKs
 

@@ -8498,5 +8498,25 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "polymarket-paper-trading (Fera Terra)",
+    "url": "https://github.com/FeraTerra/polymarket-paper-trading",
+    "section": "prediction_markets",
+    "category": "polymarket",
+    "subcategory": "l3-orderbook-simulator",
+    "language": "Python",
+    "stars": 0,
+    "last_push": "2026-12-06",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "MIT-licensed Polymarket paper-trading and L3 price-time (FIFO) order-book replay starter for py-clob-client bots, paired with an MIT-licensed MCP server (FeraTerra/mcp-server-feraterra). Runs a local localhost:8085 CLOB wire proxy that enforces ERC-1155 conditional token splits, $0.001 tick queues, quadratic p(1-p) taker fees, and configurable cancel-latency snipe diagnostics alongside a parallel naive paper fill tracker.",
+    "good_at": "Testing py-clob-client market-making bots against L3 queue priority, conditional-token inventory rules, and cancel-window adverse selection locally without touching live funds.",
+    "limitations": "The starter scripts, recorded .trace.jsonl tapes, and MCP server are MIT open source, while the underlying prebuilt feraterra C++23 engine wheel is proprietary (free Hobby tier for single-market shadow and trace replay; paid plans for multi-market chaos packs and CI gates).",
+    "sources": [
+      "https://github.com/FeraTerra/polymarket-paper-trading",
+      "https://github.com/FeraTerra/mcp-server-feraterra",
+      "https://feraterra.app/guides/polymarket-paper-trading-backtest"
+    ]
   }
 ]
