@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -16,7 +16,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 ## Contents
 
 - 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
-- ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
+- ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 72 projects
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
@@ -342,6 +342,7 @@ Use **NautilusTrader** or **LEAN** when you want a full engine with IBKR adapter
 | [**RogerThat (TradingView -> Hummingbot bridge)**](https://github.com/TheHolyRoger/RogerThat) | 61 | Python | 🟡 | Turning TradingView Pine Script alerts into live Hummingbot order actions without writing a custom webhook receiver. |
 | [**tv2alpaca**](https://github.com/Juicestus/tv2alpaca) | 2 | Python | 🔴 | Minimal reference implementation for a TradingView-to-Alpaca webhook relay. |
 | [**traderouter (TradingView -> NinjaTrader 8 bridge)**](https://github.com/roydufek/traderouter) | 0 | C# | 🟢 | Low-latency TradingView alert to NinjaTrader 8 order routing with multi-account trade copying. |
+| [**tradingview-webhook-trading-bot**](https://github.com/Nyria-LLC/tradingview-webhook-trading-bot) | 0 | Python | 🟢 | Running your own TradingView-to-broker webhook endpoint for US equities with per-broker guides and a dry-run mode. |
 
 ### Other
 

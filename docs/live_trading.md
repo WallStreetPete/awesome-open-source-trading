@@ -440,6 +440,12 @@ A TradingView webhook bridge that executes trades on NinjaTrader 8 via a custom 
 ✅ *Good at:* Low-latency TradingView alert to NinjaTrader 8 order routing with multi-account trade copying.  
 ⚠️ *Limitations:* Very small/new project (0 stars); NinjaTrader-specific and Windows-only, mirroring the general fragmentation of TradingView bridge projects in this space.
 
+**[tradingview-webhook-trading-bot](https://github.com/Nyria-LLC/tradingview-webhook-trading-bot)** · Python · ★ 0 · last push 2026-12-09  
+A self-hosted FastAPI app that receives TradingView webhook alerts and turns them into stock and ETF market or limit orders at Alpaca, Tradier, tastytrade or Charles Schwab. It checks a shared secret and the alert fields, then answers with the broker's order id or the reason it refused. Dry run is the default, and each broker has its own live flag.
+
+✅ *Good at:* Running your own TradingView-to-broker webhook endpoint for US equities with per-broker guides and a dry-run mode.  
+⚠️ *Limitations:* Stocks and ETFs only (no options, shorts, crypto or futures); new project with 0 stars, created November 2026.
+
 </details>
 
 ## Other
