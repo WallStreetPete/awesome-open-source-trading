@@ -5594,6 +5594,24 @@
     ]
   },
   {
+    "name": "tradingview-webhook-trading-bot",
+    "url": "https://github.com/Nyria-LLC/tradingview-webhook-trading-bot",
+    "section": "live_trading",
+    "category": "webhook-bridge",
+    "subcategory": "tradingview",
+    "language": "Python",
+    "stars": 0,
+    "last_push": "2026-12-09",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "A self-hosted FastAPI app that receives TradingView webhook alerts and turns them into stock and ETF market or limit orders at Alpaca, Tradier, tastytrade or Charles Schwab. It checks a shared secret and the alert fields, then answers with the broker's order id or the reason it refused. Dry run is the default, and each broker has its own live flag.",
+    "good_at": "Running your own TradingView-to-broker webhook endpoint for US equities with per-broker guides and a dry-run mode.",
+    "limitations": "Stocks and ETFs only (no options, shorts, crypto or futures); new project with 0 stars, created November 2026.",
+    "sources": [
+      "https://github.com/Nyria-LLC/tradingview-webhook-trading-bot"
+    ]
+  },
+  {
     "name": "ib-gateway-docker (lylecodes IPv6/Railway fork)",
     "url": "https://github.com/lylecodes/ib-gateway-docker",
     "section": "live_trading",
