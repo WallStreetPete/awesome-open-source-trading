@@ -436,6 +436,12 @@ A betting/trading framework originally built around the Betfair Exchange, provid
 ✅ *Good at:* Battle-tested strategy/backtest/live architecture for exchange-style betting markets, directly analogous to prediction-market CLOBs.  
 ⚠️ *Limitations:* Native integration is Betfair-specific; using it for Kalshi/Polymarket requires writing a custom market-data/execution adapter.
 
+**[prognosx-sdk](https://github.com/prognosx-grok/prognosx-sdk)** · Python · ★ 0 · last push 2026-12-12  
+The official, dependency-free Python library from PrognosX (https://prognosx.com), published on PyPI as prognosx-sdk (https://pypi.org/project/prognosx-sdk/). It converts Polymarket share prices in cents into decimal, American and fractional sports odds and back, and computes the Polymarket sports taker fee (0.05 x p x (1 - p) per share by default) plus the break-even win rate after fees. It runs locally and does not connect to a wallet, call an API or place orders.
+
+✅ *Good at:* Small, dependency-free conversions between Polymarket share prices and sportsbook odds formats, with fee-aware break-even calculations for sports markets.  
+⚠️ *Limitations:* Utility library only: no market data fetching, order execution or wallet access, and fee rates differ by market so the default sports taker rate must be checked against Polymarket's current fee docs.
+
 </details>
 
 ## Other venues (Manifold, PredictIt, Limitless, DFlow…)

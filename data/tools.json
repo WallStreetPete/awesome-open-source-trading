@@ -7637,6 +7637,26 @@
     ]
   },
   {
+    "name": "prognosx-sdk",
+    "url": "https://github.com/prognosx-grok/prognosx-sdk",
+    "section": "prediction_markets",
+    "category": "sports-odds",
+    "subcategory": "odds-conversion",
+    "language": "Python",
+    "stars": 0,
+    "last_push": "2026-12-12",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "The official, dependency-free Python library from PrognosX (https://prognosx.com), published on PyPI as prognosx-sdk (https://pypi.org/project/prognosx-sdk/). It converts Polymarket share prices in cents into decimal, American and fractional sports odds and back, and computes the Polymarket sports taker fee (0.05 x p x (1 - p) per share by default) plus the break-even win rate after fees. It runs locally and does not connect to a wallet, call an API or place orders.",
+    "good_at": "Small, dependency-free conversions between Polymarket share prices and sportsbook odds formats, with fee-aware break-even calculations for sports markets.",
+    "limitations": "Utility library only: no market data fetching, order execution or wallet access, and fee rates differ by market so the default sports taker rate must be checked against Polymarket's current fee docs.",
+    "sources": [
+      "https://github.com/prognosx-grok/prognosx-sdk",
+      "https://pypi.org/project/prognosx-sdk/",
+      "https://prognosx.com"
+    ]
+  },
+  {
     "name": "polymarket-subgraph",
     "url": "https://github.com/Polymarket/polymarket-subgraph",
     "section": "prediction_markets",
