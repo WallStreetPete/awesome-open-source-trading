@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -17,7 +17,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 
 - 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
-- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
+- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 84 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
 - 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
@@ -477,6 +477,7 @@ markets” libraries (**pmxt**, **dr-manhattan**) now fill the gap.
 | [**sports-betting (georgedouzas)**](https://github.com/georgedouzas/sports-betting) | 799 | Python | 🟢 | Mature, well-documented odds/value-betting modeling library with real historical datasets and scikit-learn integration. |
 | [**polymarket-tennis**](https://github.com/livetennisapi/polymarket-tennis) | 315 | Python | 🟢 | Clean live-score-to-market matching pipeline specifically for tennis, a niche well-covered event-market category. |
 | [**flumine**](https://github.com/betcode-org/flumine) | 245 | Python | 🟢 | Battle-tested strategy/backtest/live architecture for exchange-style betting markets, directly analogous to prediction-market CLOBs. |
+| [**prognosx-sdk**](https://github.com/prognosx-grok/prognosx-sdk) | 0 | Python | 🟢 | Small, dependency-free conversions between Polymarket share prices and sportsbook odds formats, with fee-aware break-even calculations for sports markets. |
 
 ### Other venues (Manifold, PredictIt, Limitless, DFlow…)
 
