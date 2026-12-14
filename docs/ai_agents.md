@@ -262,6 +262,12 @@ AxonX is an open-source quantitative research harness with plugin-based tasks an
 ✅ *Good at:* Giving researchers and external AI agents a shared interface for running and inspecting quantitative research experiments with traceable artifacts.  
 ⚠️ *Limitations:* Early-stage project without established external adoption; market-data downloads in the Alpha158 demo require a Tushare token, and model-backed agents require separate model configuration.
 
+**[Hydromancer MCP](https://github.com/joshavenue/Hydromancer-MCP)** · TypeScript · ★ 0 · last push 2026-11-26  
+A read-only Model Context Protocol server exposing Hyperliquid perpetuals and spot market data via the Hydromancer API (https://hydromancer.xyz/data-streaming). It gives LLM research agents structured tools for inspecting wallet positions, top traders, funding rates, open interest, liquidations, and HIP-3 markets without writing custom REST or WebSocket boilerplate. Complements the free requester-pays Hydromancer Reservoir S3 Parquet archive for historical Hyperliquid backtesting.
+
+✅ *Good at:* Querying Hyperliquid wallet positioning, funding rates, liquidations, and HIP-3 market metrics directly inside Claude Code or agent workflows.  
+⚠️ *Limitations:* Read-only market data (no order execution) and requires a Hydromancer API key for live queries.
+
 </details>
 
 ## Benchmarks
