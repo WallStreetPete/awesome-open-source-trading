@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -19,7 +19,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
-- 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
+- 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 64 projects
 - 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
 - 📚 [Strategy research papers](#strategy-research-papers) — 113 papers
 - 🧭 [Methodology & caveats](#methodology--caveats)
@@ -740,6 +740,7 @@ servers and evaluation benchmarks. **TradingAgents**, **ai-hedge-fund**, **FinRL
 | [**yahoo-finance-mcp**](https://github.com/Alex2Yang97/yahoo-finance-mcp) | 354 | Python | 🟢 | Free, no-API-key market/fundamentals data access for LLM agents, good for prototyping without cost. |
 | [**ibkr-mcp-server (ArjunDivecha)**](https://github.com/ArjunDivecha/ibkr-mcp-server) | 35 | Python | 🟠 | Bringing a full-featured brokerage (multi-account, options, short-selling) to MCP clients, unlike the many minimal IBKR MCP forks. |
 | [**AxonX**](https://github.com/FlowLLM-AI/AxonX) | 1 | Python | 🟢 | Giving researchers and external AI agents a shared interface for running and inspecting quantitative research experiments with traceable artifacts. |
+| [**Hydromancer MCP**](https://github.com/joshavenue/Hydromancer-MCP) | 0 | TypeScript | 🟢 | Querying Hyperliquid wallet positioning, funding rates, liquidations, and HIP-3 market metrics directly inside Claude Code or agent workflows. |
 
 ### Benchmarks
 
