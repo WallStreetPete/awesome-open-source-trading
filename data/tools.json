@@ -8498,5 +8498,25 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "Crypto Exchange Fees",
+    "url": "https://github.com/BestBerlin/crypto-exchange-fees",
+    "section": "backtesting",
+    "category": "data-tooling",
+    "subcategory": "exchange fee inputs for transaction cost models",
+    "language": "Python",
+    "stars": 1,
+    "last_push": "2026-12-15",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "Crypto Exchange Fees pairs a Python MCP server with dated CSV and JSON tables of base-tier maker and taker fees. NexuAlpha compiled the November 2026 snapshot from public schedules for 15 venues, with spot figures for 10 and perpetual figures for 12. The estimator flags missing rates and calculates fees from trade size and count. A separate ten-venue derivatives example converts four source units to basis points and runs offline. GitHub metadata was checked on 15 December 2026 UTC.",
+    "good_at": "Checking fee assumptions in a crypto backtest against a dated source and comparing maker and taker costs for the same trade size.",
+    "limitations": "The snapshots provide no continuous fee history, and the base-tier estimate excludes account discounts, spreads, slippage and funding.",
+    "sources": [
+      "https://github.com/BestBerlin/crypto-exchange-fees",
+      "https://github.com/BestBerlin/crypto-exchange-fees/blob/41080618fd09be4ef3ad62f743fdf7156774b999/src/crypto_exchange_fees_mcp/server.py#L128-L151",
+      "https://github.com/BestBerlin/crypto-exchange-fees/blob/41080618fd09be4ef3ad62f743fdf7156774b999/studies/2026-12-15/README.md"
+    ]
   }
 ]
