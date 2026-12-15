@@ -659,6 +659,12 @@ tidyquant bridges financial analysis and the tidyverse, bringing together market
 ✅ *Good at:* Best for R users who want financial data retrieval and standard performance analytics in an idiomatic, pipe-friendly tidyverse workflow.  
 ⚠️ *Limitations:* Not a backtesting engine itself; it's a data/analytics convenience layer that still needs quantstrat or custom logic for actual strategy simulation.
 
+**[Crypto Exchange Fees](https://github.com/BestBerlin/crypto-exchange-fees)** · Python · ★ 1 · last push 2026-12-15  
+Crypto Exchange Fees pairs a Python MCP server with dated CSV and JSON tables of base-tier maker and taker fees. NexuAlpha compiled the November 2026 snapshot from public schedules for 15 venues, with spot figures for 10 and perpetual figures for 12. The estimator flags missing rates and calculates fees from trade size and count. A separate ten-venue derivatives example converts four source units to basis points and runs offline. GitHub metadata was checked on 15 December 2026 UTC.
+
+✅ *Good at:* Checking fee assumptions in a crypto backtest against a dated source and comparing maker and taker costs for the same trade size.  
+⚠️ *Limitations:* The snapshots provide no continuous fee history, and the base-tier estimate excludes account discounts, spreads, slippage and funding.
+
 **[Backtest Doctor](https://github.com/suguobin2021/backtest-doctor)** · Python · ★ 0 · last push 2026-11-03  
 Backtest Doctor is a Python command-line tool for offline structural audits of exported OHLCV and trade-summary CSVs. It checks candle geometry, duplicate or inconsistent timestamps, declared signal-to-fill ordering, and sensitivity of reported trade returns to additional hypothetical transaction costs. Reports contain aggregate JSON or self-contained HTML findings, and the package has no runtime dependencies. Its experimental CSV adapters accept limited settled-trade summaries from backtesting.py, vectorbt and a manually prepared Freqtrade subset; it does not run those engines.
 
