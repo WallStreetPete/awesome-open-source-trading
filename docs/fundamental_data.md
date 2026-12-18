@@ -92,6 +92,12 @@ A newer (2026) open-source engine that converts SEC quarterly filings into model
 ✅ *Good at:* Producing analyst-ready Excel financial statements directly from raw XBRL, including the tricky Q4-by-subtraction calculation.  
 ⚠️ *Limitations:* Very new project with minimal community adoption/testing so far.
 
+**[Chief Index SEC CEO Benchmarks](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks)** · Python · ★ 0 · last push 2026-12-18  
+Open CC BY 4.0 empirical dataset and MIT-licensed Python notebook extracted from primary SEC Form 8-K Item 5.02 and DEF 14A filings. Covers 37,784 public-company CEO tenures (2003 to 2026), 27,706 full-registrant CEO exits, 24 recent Form 8-K interim CEO appointments, 24 scheduled 2027 handovers ($349.3B combined market cap), and 100 audited executive claim records. Quantifies survivorship bias across active-only screens, which omit 30.0% to 83.9% of annual exits.
+
+✅ *Good at:* Event-study backtesting and fundamental governance screens around Form 8-K CEO departures, interim appointments, and scheduled leadership handovers without survivorship bias.  
+⚠️ *Limitations:* Covers US SEC public registrants only; bulk raw EDGAR parsing pipelines live upstream while the open repository ships curated CSV tables, executed notebooks, and archival DOIs.
+
 </details>
 
 ## Valuation

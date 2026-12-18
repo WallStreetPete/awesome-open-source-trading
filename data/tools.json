@@ -4149,6 +4149,27 @@
     ]
   },
   {
+    "name": "Chief Index SEC CEO Benchmarks",
+    "url": "https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks",
+    "section": "fundamental_data",
+    "category": "sec-filings",
+    "subcategory": "SEC Form 8-K and DEF 14A executive turnover dataset",
+    "language": "Python",
+    "stars": 0,
+    "last_push": "2026-12-18",
+    "license": "CC-BY-4.0 / MIT",
+    "maintained": "active",
+    "explainer": "Open CC BY 4.0 empirical dataset and MIT-licensed Python notebook extracted from primary SEC Form 8-K Item 5.02 and DEF 14A filings. Covers 37,784 public-company CEO tenures (2003 to 2026), 27,706 full-registrant CEO exits, 24 recent Form 8-K interim CEO appointments, 24 scheduled 2027 handovers ($349.3B combined market cap), and 100 audited executive claim records. Quantifies survivorship bias across active-only screens, which omit 30.0% to 83.9% of annual exits.",
+    "good_at": "Event-study backtesting and fundamental governance screens around Form 8-K CEO departures, interim appointments, and scheduled leadership handovers without survivorship bias.",
+    "limitations": "Covers US SEC public registrants only; bulk raw EDGAR parsing pipelines live upstream while the open repository ships curated CSV tables, executed notebooks, and archival DOIs.",
+    "sources": [
+      "https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks",
+      "https://chiefindex.com/lists/current-interim-ceos",
+      "https://doi.org/10.7910/DVN/KPT9NS",
+      "https://doi.org/10.5281/zenodo.25340360"
+    ]
+  },
+  {
     "name": "Earnings Call NLP Strategy V2",
     "url": "https://github.com/Vxtr10/Earnings-Call-NLP-Strategy-V2",
     "section": "fundamental_data",

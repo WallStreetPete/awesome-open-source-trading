@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -20,7 +20,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
-- 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
+- 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 74 projects
 - 📚 [Strategy research papers](#strategy-research-papers) — 113 papers
 - 🧭 [Methodology & caveats](#methodology--caveats)
 - 🤝 [Contributing](#contributing)
@@ -820,6 +820,7 @@ SEC filings, valuation, transcripts, ownership, market-data SDKs, tick storage, 
 | [**sec-edgar-toolkit**](https://github.com/stefanoamorelli/sec-edgar-toolkit) | 38 | Python | 🟢 | Cross-language (Python + TS) access to the same EDGAR/XBRL data model for full-stack apps. |
 | [**py-sec-xbrl**](https://github.com/zhaolewen/py-sec-xbrl) | 25 | Python | 🟠 | Alternative parsing strategy worth checking when other libraries choke on a particular filer's taxonomy. |
 | [**sec-data**](https://github.com/baimmm6767/sec-data) | 2 | Python | 🟢 | Producing analyst-ready Excel financial statements directly from raw XBRL, including the tricky Q4-by-subtraction calculation. |
+| [**Chief Index SEC CEO Benchmarks**](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks) | 0 | Python | 🟢 | Event-study backtesting and fundamental governance screens around Form 8-K CEO departures, interim appointments, and scheduled leadership handovers without survivorship bias. |
 
 ### Valuation
 
