@@ -479,6 +479,12 @@ FactorAnalytics provides fitting and analysis methods for the three main classes
 ✅ *Good at:* Useful R-native tooling for fitting and comparing fundamental, time-series and statistical factor models feeding into risk/portfolio work.  
 ⚠️ *Limitations:* Development has slowed and the R factor-modeling ecosystem is much smaller than Python's (e.g. Qlib, Spectre).
 
+**[purgedcv](https://github.com/eslazarev/purged-cross-validation)** · Python · ★ 70 · last push 2026-12-13  
+purgedcv provides scikit-learn splitters for trading signals whose outcomes become known at different times. For example, a price target may be reached the next day or expire after 20 days. Walk-forward validation keeps only outcomes known by the first test prediction. Purged and combinatorial splits remove training observations whose label windows overlap the test windows.
+
+✅ *Good at:* Checking existing splits for overlapping label windows and testing signals with variable holding periods.  
+⚠️ *Limitations:* Users must supply prediction and evaluation times, and the checks cannot detect look-ahead bias in feature construction.
+
 **[covFactorModel (R)](https://github.com/dppalomar/covFactorModel)** · R · ★ 39 · last push 2019-03-25  
 covFactorModel provides covariance matrix estimation via statistical and fundamental factor models in R, a foundational building block for risk models used in portfolio optimization and risk parity. It comes from the same ConvexFi research group as riskParityPortfolio and sparseIndexTracking.
 
