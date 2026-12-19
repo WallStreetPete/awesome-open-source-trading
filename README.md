@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -15,7 +15,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 
 ## Contents
 
-- 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
+- 🧪 [Backtesting & quant research](#backtesting--quant-research) — 111 projects
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
@@ -149,6 +149,7 @@ If you want the same strategy code to run in backtest and live, start with **Nau
 | [**firmai/machine-learning-asset-management**](https://github.com/firmai/machine-learning-asset-management) | 1.8k | Jupyter Notebook | 🔴 | Useful as a curated survey of ML techniques applied to asset management/factor investing, for discovering approaches and papers. |
 | [**alphalens-reloaded**](https://github.com/stefan-jansen/alphalens-reloaded) | 652 | Python | 🟢 | The current standard tool for factor/signal predictive-power evaluation (IC, quantile spreads, turnover, decay) on a modern Python stack. |
 | [**FactorAnalytics (R)**](https://github.com/braverock/FactorAnalytics) | 85 | R | 🟡 | Useful R-native tooling for fitting and comparing fundamental, time-series and statistical factor models feeding into risk/portfolio work. |
+| [**purgedcv**](https://github.com/eslazarev/purged-cross-validation) | 70 | Python | 🟢 | Checking existing splits for overlapping label windows and testing signals with variable holding periods. |
 | [**covFactorModel (R)**](https://github.com/dppalomar/covFactorModel) | 39 | R | 🟡 | Useful as a lightweight R tool for factor-model-based covariance estimation feeding into downstream portfolio optimization. |
 
 ### Performance analytics & tearsheets

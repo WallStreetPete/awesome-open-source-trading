@@ -2867,6 +2867,26 @@
     ]
   },
   {
+    "name": "purgedcv",
+    "url": "https://github.com/eslazarev/purged-cross-validation",
+    "section": "backtesting",
+    "category": "factor-research",
+    "subcategory": "cross-validation for overlapping label windows",
+    "language": "Python",
+    "stars": 70,
+    "last_push": "2026-12-13",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "purgedcv provides scikit-learn splitters for trading signals whose outcomes become known at different times. For example, a price target may be reached the next day or expire after 20 days. Walk-forward validation keeps only outcomes known by the first test prediction. Purged and combinatorial splits remove training observations whose label windows overlap the test windows.",
+    "good_at": "Checking existing splits for overlapping label windows and testing signals with variable holding periods.",
+    "limitations": "Users must supply prediction and evaluation times, and the checks cannot detect look-ahead bias in feature construction.",
+    "sources": [
+      "https://github.com/eslazarev/purged-cross-validation",
+      "https://github.com/eslazarev/purged-cross-validation/blob/main/docs/splitter-comparison.md",
+      "https://pypi.org/project/purgedcv/"
+    ]
+  },
+  {
     "name": "Quantitative (jeffrey-liang)",
     "url": "https://github.com/jeffrey-liang/quantitative",
     "section": "backtesting",
