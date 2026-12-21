@@ -8498,5 +8498,25 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "PhotonTest",
+    "url": "https://github.com/photon-research/photontest",
+    "section": "backtesting",
+    "category": "backtesting-engine",
+    "subcategory": "event-driven",
+    "language": "Python / Rust",
+    "stars": 0,
+    "last_push": "2026-12-20",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "PhotonTest runs local portfolio backtests from Python or RealTest-style .rts scripts. Its browser notebook runs an ETF example so users can try several strategies in one account. The .rts audit command reports which parts of an existing script it can run and which need changes. GitHub metadata was checked on 2026-12-21.",
+    "good_at": "Testing strategies together when they share capital and checking RealTest-style scripts before moving them to a different engine.",
+    "limitations": "The .rts importer supports a documented subset, so existing scripts and trade results can differ from native RealTest.",
+    "sources": [
+      "https://github.com/photon-research/photontest",
+      "https://photonresearch.dev/photontest",
+      "https://photonresearch.dev/photontest/realtest"
+    ]
   }
 ]
