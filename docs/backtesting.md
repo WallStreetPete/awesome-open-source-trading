@@ -387,6 +387,12 @@ OpenBacktesting is a Python framework for single-asset historical backtesting. S
 ✅ *Good at:* Inspecting individual historical strategy runs and comparing parameter settings in Python.  
 ⚠️ *Limitations:* Early-stage project with a short public track record; it does not provide live execution or a multi-asset portfolio account.
 
+**[PhotonTest](https://github.com/photon-research/photontest)** · Python / Rust · ★ 0 · last push 2026-12-20  
+PhotonTest runs local portfolio backtests from Python or RealTest-style .rts scripts. Its browser notebook runs an ETF example so users can try several strategies in one account. The .rts audit command reports which parts of an existing script it can run and which need changes. GitHub metadata was checked on 2026-12-21.
+
+✅ *Good at:* Testing strategies together when they share capital and checking RealTest-style scripts before moving them to a different engine.  
+⚠️ *Limitations:* The .rts importer supports a documented subset, so existing scripts and trade results can differ from native RealTest.
+
 </details>
 
 ## Research platforms
