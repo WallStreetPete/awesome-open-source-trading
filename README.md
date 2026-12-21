@@ -740,6 +740,7 @@ servers and evaluation benchmarks. **TradingAgents**, **ai-hedge-fund**, **FinRL
 | [**yahoo-finance-mcp**](https://github.com/Alex2Yang97/yahoo-finance-mcp) | 354 | Python | 🟢 | Free, no-API-key market/fundamentals data access for LLM agents, good for prototyping without cost. |
 | [**ibkr-mcp-server (ArjunDivecha)**](https://github.com/ArjunDivecha/ibkr-mcp-server) | 35 | Python | 🟠 | Bringing a full-featured brokerage (multi-account, options, short-selling) to MCP clients, unlike the many minimal IBKR MCP forks. |
 | [**AxonX**](https://github.com/FlowLLM-AI/AxonX) | 1 | Python | 🟢 | Giving researchers and external AI agents a shared interface for running and inspecting quantitative research experiments with traceable artifacts. |
+| [**AI K-Stock Data**](https://github.com/na77tech-creator/aikstockdata) | 7 | - | 🟢 | Free hosted remote MCP (no API key) for Korean equities: KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures and earnings for LLM agents. |
 
 ### Benchmarks
 
