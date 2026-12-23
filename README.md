@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -18,7 +18,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 - 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
-- 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
+- 📐 [Options, greeks & volatility](#options-greeks--volatility) — 68 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
 - 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
 - 📚 [Strategy research papers](#strategy-research-papers) — 113 papers
@@ -644,6 +644,7 @@ and **py_vollib** is the lightweight Black–Scholes / greeks / IV stack.
 | [**awesome-options-analytics**](https://github.com/FlashAlpha-lab/awesome-options-analytics) | 44 | — | 🟢 | A single, actively-updated jumping-off point specifically for options/derivatives analytics tools. |
 | [**alpaca-options-framework**](https://github.com/milgar7969/alpaca-options-framework) | 22 | Python | 🟢 | Actively maintained, Alpaca-specific scaffolding that captures real-world API gotchas for live options bots. |
 | [**thales**](https://github.com/cm-jones/thales) | 11 | C++ | 🟠 | One of the few actively-designed C++ (rather than Python) open-source options trading bots. |
+| [**free-wheel-strategy-google-sheet**](https://github.com/uhbuhb/free-wheel-strategy-google-sheet) | 0 | Google Sheets | 🟢 | Seeing what each open put or call did over time while held, inside a spreadsheet tracker. |
 
 [⬆ back to top](#contents)
 

@@ -442,4 +442,10 @@ Thales is a C++ options trading bot, a rarer entrant among the mostly-Python opt
 ✅ *Good at:* One of the few actively-designed C++ (rather than Python) open-source options trading bots.  
 ⚠️ *Limitations:* Small community, C++ raises the contribution/usage bar, and it has been quiet for over a year.
 
+**[free-wheel-strategy-google-sheet](https://github.com/uhbuhb/free-wheel-strategy-google-sheet)** · Google Sheets · ★ 0 · last push 2026-12-22  
+An MIT-licensed Google Sheets template for tracking wheel strategy trades (cash-secured puts and covered calls). Each row draws a chart of that option contract's price history with the built-in =IMAGE() function, pointed at chart images from deepinthe.money, and links to a replay of the position.
+
+✅ *Good at:* Seeing what each open put or call did over time while held, inside a spreadsheet tracker.  
+⚠️ *Limitations:* Chart images come from the hosted deepinthe.money service; the repo itself holds the template documentation rather than chart-rendering code.
+
 </details>
