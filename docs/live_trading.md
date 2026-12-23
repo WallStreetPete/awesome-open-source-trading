@@ -258,6 +258,18 @@ An open-source bridge connecting both MetaTrader 4 and MetaTrader 5 to Python vi
 ✅ *Good at:* Bridging both legacy MT4 and current MT5 platforms to Python with minimal MQL setup for retail FX bots.  
 ⚠️ *Limitations:* Depends on a running MetaTrader terminal instance; MT4/MT5 are Windows-native platforms requiring extra setup on Linux/Mac.
 
+**[tradovate-client](https://github.com/QuantQJ/tradovate-client)** · Python · ★ 0 · last push 2026-12-12  
+An unofficial, synchronous Python client for the Tradovate futures API. It covers REST account, order, position and fill calls, a user-event WebSocket and a market-data WebSocket, with token renewal and reconnection. When a submission's outcome is unclear, it reports that to the caller instead of resending the order. The REST client uses only the standard library; streaming needs an optional dependency.
+
+✅ *Good at:* Reading Tradovate accounts, placing futures orders and streaming account events or market data from Python.  
+⚠️ *Limitations:* Developer preview with no async client; the automated tests use simulated broker responses, and Tradovate may charge for API access and market data.
+
+**[anybroker](https://github.com/QuantQJ/anybroker)** · Python · ★ 0 · last push 2026-12-12  
+A Python library that puts one order, position and account interface over Tradovate, Interactive Brokers, Alpaca and CCXT venues. Each adapter reports which order features it supports, so callers can check before using them. The included anyhook command receives TradingView alerts and routes them to a configured broker. Submission tracking for duplicate and unresolved orders is in memory by default, with optional persistence to disk.
+
+✅ *Good at:* Using the same Python order code across futures, equities and crypto brokers, or routing TradingView alerts to them.  
+⚠️ *Limitations:* Developer preview; the automated tests use simulated broker responses, there is no unified market-data streaming, and the IBKR adapter depends on the archived ib_insync.
+
 </details>
 
 ## Execution & OMS
