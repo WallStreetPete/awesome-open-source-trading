@@ -29,7 +29,7 @@
     "last_push": "2026-04-13",
     "license": "MIT",
     "maintained": true,
-    "explainer": "Kronos (AAAI 2026) is the first open-source foundation model trained specifically on the 'language' of financial markets — K-line (OHLCV candlestick) sequences from 45+ global exchanges — using a two-stage tokenizer + autoregressive transformer design built to handle the high-noise, non-stationary character of market data, unlike general-purpose TSFMs. It has a live BTC/USDT forecast demo and has become the most-starred entry in this whole catalog.",
+    "explainer": "Kronos (AAAI 2026) is the first open-source foundation model trained specifically on the 'language' of financial markets \u2014 K-line (OHLCV candlestick) sequences from 45+ global exchanges \u2014 using a two-stage tokenizer + autoregressive transformer design built to handle the high-noise, non-stationary character of market data, unlike general-purpose TSFMs. It has a live BTC/USDT forecast demo and has become the most-starred entry in this whole catalog.",
     "good_at": "Purpose-built representation learning/forecasting over raw candlestick data across many exchanges and assets, with released fine-tuning scripts.",
     "limitations": "A forecasting/representation model, not a trading strategy or execution system; predicting noisy financial series remains fundamentally hard regardless of pretraining.",
     "sources": [
@@ -50,7 +50,7 @@
     "maintained": true,
     "explainer": "Vibe-Trading lets a user describe a trading strategy idea in natural language and an LLM agent pipeline handles data collection (Yahoo Finance, Binance, Tushare, etc.), feature engineering across 460+ built-in alpha factors, and backtesting with transaction costs/slippage, exposing 54 MCP tools for any MCP client. It is explicitly research/backtesting-only (no live execution) and, alongside HKUDS/AI-Trader, is part of a very fast-growing family of 'vibe coding for trading' repos from the same HKU lab that hit tens of thousands of stars within days of release.",
     "good_at": "Turning a plain-English strategy description into a runnable, backtested pipeline without writing factor code by hand.",
-    "limitations": "Extremely new with unusually rapid star growth typical of viral/hype AI repos in 2026 — treat star count with caution until independently verified for quality/longevity; explicitly not for live trading.",
+    "limitations": "Extremely new with unusually rapid star growth typical of viral/hype AI repos in 2026 \u2014 treat star count with caution until independently verified for quality/longevity; explicitly not for live trading.",
     "sources": [
       "https://github.com/HKUDS/Vibe-Trading"
     ]
@@ -104,7 +104,7 @@
     "maintained": true,
     "explainer": "AI-Trader (paper arXiv:2512.10971, from HKU) is described as the first fully-automated, live, and data-uncontaminated evaluation for LLM financial-decision agents across US stocks, A-shares and crypto at multiple trading frequencies, under a 'minimal information' paradigm where agents must independently search/verify/synthesize live information. Findings: general intelligence doesn't reliably translate to trading skill, and risk control drives cross-market robustness.",
     "good_at": "Rigorous, contamination-resistant, multi-market live evaluation methodology for autonomous trading agents.",
-    "limitations": "Same rapid, hype-driven star growth pattern seen across HKUDS's other trading repos (Vibe-Trading) — worth verifying independently rather than trusting star count as a maturity signal.",
+    "limitations": "Same rapid, hype-driven star growth pattern seen across HKUDS's other trading repos (Vibe-Trading) \u2014 worth verifying independently rather than trusting star count as a maturity signal.",
     "sources": [
       "https://github.com/HKUDS/AI-Trader",
       "https://arxiv.org/abs/2512.10971"
@@ -160,7 +160,7 @@
     "license": "Apache-2.0",
     "maintained": true,
     "explainer": "QuantDinger is a broader open-source 'AI Trading OS' (crypto/stocks/forex, agent/vibe trading, Python strategy authoring, backtesting, paper/live trading, and a multi-tenant trading-SaaS scaffold with billing) that integrates Jev System One as an optional, auditable PASS/REJECT gate in front of strategy and quick-trade entry orders.",
-    "good_at": "Using Jev not as the whole decision engine but as a lightweight, auditable sanity-check gate layered on top of an existing strategy/backtesting platform — arguably a more defensible pattern than letting Jev decide trades outright.",
+    "good_at": "Using Jev not as the whole decision engine but as a lightweight, auditable sanity-check gate layered on top of an existing strategy/backtesting platform \u2014 arguably a more defensible pattern than letting Jev decide trades outright.",
     "limitations": "Very rapid star growth (nearly 12k stars within days) is a red flag typical of the current wave of hype-driven AI-trading repos; the platform is broad/ambitious (SaaS billing etc.) which increases surface area to evaluate before trusting it.",
     "sources": [
       "https://github.com/OpenByteInc/QuantDinger",
@@ -178,9 +178,9 @@
     "last_push": "2023-04-16",
     "license": "Apache-2.0",
     "maintained": false,
-    "explainer": "A large, very popular grab-bag of machine learning and deep learning approaches to stock forecasting and simple trading bots/simulations (LSTMs, GAs, RL, attention models, etc.) — widely used as a learning reference despite being an unmaintained collection rather than a coherent framework.",
+    "explainer": "A large, very popular grab-bag of machine learning and deep learning approaches to stock forecasting and simple trading bots/simulations (LSTMs, GAs, RL, attention models, etc.) \u2014 widely used as a learning reference despite being an unmaintained collection rather than a coherent framework.",
     "good_at": "Breadth of example implementations for many classic and deep ML forecasting techniques applied to stocks in one place.",
-    "limitations": "Unmaintained since 2023; individual notebooks vary widely in rigor and many overfit small samples — treat as educational examples, not vetted strategies.",
+    "limitations": "Unmaintained since 2023; individual notebooks vary widely in rigor and many overfit small samples \u2014 treat as educational examples, not vetted strategies.",
     "sources": [
       "https://github.com/huseinzol05/Stock-Prediction-Models"
     ]
@@ -322,7 +322,7 @@
     "last_push": "2025-06-04",
     "license": "Apache-2.0",
     "maintained": false,
-    "explainer": "TradeMaster (NTU) is a first-of-its-kind unified platform covering the full RL-for-trading pipeline — data, 15 RL algorithms, six trading scenarios (order execution, portfolio management, etc.), and visualization/evaluation tools — across China A-shares, US stocks, crypto and forex.",
+    "explainer": "TradeMaster (NTU) is a first-of-its-kind unified platform covering the full RL-for-trading pipeline \u2014 data, 15 RL algorithms, six trading scenarios (order execution, portfolio management, etc.), and visualization/evaluation tools \u2014 across China A-shares, US stocks, crypto and forex.",
     "good_at": "Breadth: one platform spanning multiple markets, trading scenarios and RL algorithms with built-in evaluation/visualization.",
     "limitations": "No pushes since mid-2025, so newer RL algorithms/market data integrations are not being added.",
     "sources": [
@@ -340,7 +340,7 @@
     "last_push": "2025-06-05",
     "license": "MIT",
     "maintained": false,
-    "explainer": "An MCP server for the Financial Datasets stock market API, giving LLM agents tools for income statements, balance sheets, cash flow statements, current/historical stock and crypto prices, and company news — a popular, lightweight fundamentals-data MCP used by several of the LLM-trading-agent projects in this catalog for grounding.",
+    "explainer": "An MCP server for the Financial Datasets stock market API, giving LLM agents tools for income statements, balance sheets, cash flow statements, current/historical stock and crypto prices, and company news \u2014 a popular, lightweight fundamentals-data MCP used by several of the LLM-trading-agent projects in this catalog for grounding.",
     "good_at": "Clean, purpose-built tool surface for company fundamentals plus prices/news in one MCP server.",
     "limitations": "No commits since mid-2025 despite strong star count; check for maintained forks before depending on it in production.",
     "sources": [
@@ -395,7 +395,7 @@
     "license": "MIT",
     "maintained": true,
     "explainer": "The most-starred and apparently reference implementation of a Jev-powered trading bot: it makes one AI trade decision every Monad blockchain block (~300ms) by having TypeSafe's Jev model read the Kuru MON-USDC order book and answer a simple buy/sell/hold judgment, posting post-only limit orders in Bun/TypeScript with a dry-run mode and an SSE live dashboard. Jev itself is TypeSafe AI's first 'System One' model, launched Sept 15 2026 with $40M led by DCVC and built by Diogo Almeida (co-inventor of RLHF/InstructGPT); it returns typed, calibrated-probability judgments over program state in 70-500ms rather than generating free text, via api.typesafe.ai/v1/systemone and the TYPESAFE_API_KEY env var.",
-    "good_at": "Demonstrating Jev's core pitch — sub-second, typed, probabilistic decisions — in a genuinely latency-sensitive trading loop (one decision per ~300ms blockchain block).",
+    "good_at": "Demonstrating Jev's core pitch \u2014 sub-second, typed, probabilistic decisions \u2014 in a genuinely latency-sensitive trading loop (one decision per ~300ms blockchain block).",
     "limitations": "Days-old project on a niche L1 (Monad) DEX (Kuru); Jev only judges a snapshot order book and cannot itself validate whether the resulting trades are actually profitable long-run.",
     "sources": [
       "https://github.com/jarrodwatts/jev-trader",
@@ -468,7 +468,7 @@
     "last_push": "2026-08-22",
     "license": "MIT",
     "maintained": true,
-    "explainer": "Official starter scripts/notebooks for the Numerai tournament, where data scientists submit ML models on obfuscated financial features to a crowd-sourced hedge fund that stakes real capital on aggregated predictions — a genuinely live, real-money application of ML trading at scale.",
+    "explainer": "Official starter scripts/notebooks for the Numerai tournament, where data scientists submit ML models on obfuscated financial features to a crowd-sourced hedge fund that stakes real capital on aggregated predictions \u2014 a genuinely live, real-money application of ML trading at scale.",
     "good_at": "A real, ongoing live proving-ground for ML models against actual market-neutral hedge fund capital, with obfuscated data avoiding overfitting-to-known-tickers.",
     "limitations": "Only the starter kit is open; the actual fund's model-selection/staking mechanics and most competitors' models are private.",
     "sources": [
@@ -488,7 +488,7 @@
     "maintained": true,
     "explainer": "Alpaca's official MCP server exposes trading (stocks, ETFs, crypto, options), account/portfolio data, and market data analysis as MCP tools so any MCP-compatible LLM client (Claude, IDEs, etc.) can research and place trades in plain English against a real (paper or live) brokerage.",
     "good_at": "First-party, broker-maintained MCP integration that connects an LLM agent directly to real order placement and account data.",
-    "limitations": "Ties an LLM directly to a real brokerage account — meaningful operational/financial risk if used for live (non-paper) trading without guardrails.",
+    "limitations": "Ties an LLM directly to a real brokerage account \u2014 meaningful operational/financial risk if used for live (non-paper) trading without guardrails.",
     "sources": [
       "https://github.com/alpacahq/alpaca-mcp-server"
     ]
@@ -540,7 +540,7 @@
     "last_push": "2026-08-13",
     "license": "CC0-1.0",
     "maintained": true,
-    "explainer": "A curated, actively updated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy and execution — a good discovery entry point for this entire space.",
+    "explainer": "A curated, actively updated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy and execution \u2014 a good discovery entry point for this entire space.",
     "good_at": "Fast discovery of new LLM-trading-agent and trading-MCP-server projects as they appear.",
     "limitations": "A links list, not software; inclusion in the list does not itself imply quality/reliability.",
     "sources": [
@@ -597,7 +597,7 @@
     "maintained": true,
     "explainer": "The main community-curated index of official TypeSafe resources and third-party Jev/'System One model' projects (SDKs, agent tooling, workflows, and application examples including several of the trading repos in this catalog), updated daily as of Sept 2026 given how new the Jev ecosystem is. Related lists exist under similar names (Anil-matcha/awesome-jev-by-typesafe, AnotiaWang/awesome-jev, luantak/awesome-jev-by-typesafe).",
     "good_at": "The best single starting point for tracking the fast-growing Jev/TypeSafe ecosystem, including its finance/trading applications.",
-    "limitations": "General-purpose Jev list, not finance-specific, and — like everything Jev-related — only days old with unproven long-term curation quality.",
+    "limitations": "General-purpose Jev list, not finance-specific, and \u2014 like everything Jev-related \u2014 only days old with unproven long-term curation quality.",
     "sources": [
       "https://github.com/AbdelStark/awesome-typesafe",
       "https://abdelstark.github.io/awesome-typesafe/"
@@ -614,7 +614,7 @@
     "last_push": "2026-06-11",
     "license": "MIT",
     "maintained": true,
-    "explainer": "The official MCP server for Massive.com (the rebrand of Polygon.io) financial market data, exposing stock/options/forex/crypto aggregates, real-time and historical trades/quotes, snapshots, fundamentals and reference data as MCP tools. The polygon-io/mcp_polygon GitHub path now redirects here following the Polygon → Massive rebrand.",
+    "explainer": "The official MCP server for Massive.com (the rebrand of Polygon.io) financial market data, exposing stock/options/forex/crypto aggregates, real-time and historical trades/quotes, snapshots, fundamentals and reference data as MCP tools. The polygon-io/mcp_polygon GitHub path now redirects here following the Polygon \u2192 Massive rebrand.",
     "good_at": "Broad, first-party coverage of multi-asset-class market data as MCP tools for any LLM agent.",
     "limitations": "Requires a paid Massive/Polygon API key for most non-trivial usage tiers; several third-party forks (stockseas/polygon-mcp, EternisAI/mcp_polygon) exist and can drift out of sync.",
     "sources": [
@@ -706,7 +706,7 @@
     "last_push": "2026-07-24",
     "license": "Other",
     "maintained": true,
-    "explainer": "A curated collection specifically of research papers (with links to available code/benchmarks) on LLM-based quantitative trading and investment research — useful for tracing which of the papers referenced elsewhere in this catalog (FinAgent, FinCon, AlphaAgents, etc.) actually have released code.",
+    "explainer": "A curated collection specifically of research papers (with links to available code/benchmarks) on LLM-based quantitative trading and investment research \u2014 useful for tracing which of the papers referenced elsewhere in this catalog (FinAgent, FinCon, AlphaAgents, etc.) actually have released code.",
     "good_at": "Tracking the academic paper trail behind this fast-moving research area.",
     "limitations": "Papers-focused; many linked papers still lack public code (as seen with FinAgent/FinCon in this catalog).",
     "sources": [
@@ -761,7 +761,7 @@
     "last_push": "2026-03-23",
     "license": "none",
     "maintained": false,
-    "explainer": "An independent, smaller 'vibe trading' framework where users describe strategies in natural language and AI agents generate, backtest, and deploy executable code across exchanges — same concept as HKUDS/Vibe-Trading but a separate, much smaller project/organization.",
+    "explainer": "An independent, smaller 'vibe trading' framework where users describe strategies in natural language and AI agents generate, backtest, and deploy executable code across exchanges \u2014 same concept as HKUDS/Vibe-Trading but a separate, much smaller project/organization.",
     "good_at": "A lighter-weight alternative implementation of the natural-language-to-strategy pattern with exchange deployment hooks.",
     "limitations": "Low activity since March 2026 and far smaller community than the HKUDS project of a similar name.",
     "sources": [
@@ -779,7 +779,7 @@
     "last_push": "2026-02-27",
     "license": "none",
     "maintained": false,
-    "explainer": "FinCon (NeurIPS 2024) proposes a manager-analyst hierarchy of LLM agents with 'conceptual verbal reinforcement' — a self-critiquing mechanism that episodically updates a shared textual belief system instead of numeric RL rewards. The GitHub repo exists mainly as a placeholder: the authors stated the data agent depends on commercial APIs that block a full open release, and only single-agent components/datasets have been published.",
+    "explainer": "FinCon (NeurIPS 2024) proposes a manager-analyst hierarchy of LLM agents with 'conceptual verbal reinforcement' \u2014 a self-critiquing mechanism that episodically updates a shared textual belief system instead of numeric RL rewards. The GitHub repo exists mainly as a placeholder: the authors stated the data agent depends on commercial APIs that block a full open release, and only single-agent components/datasets have been published.",
     "good_at": "The paper's manager/analyst/risk-control hierarchy design is widely cited as a template for financial multi-agent systems.",
     "limitations": "Full multi-agent code has not been publicly released; the repo is effectively a stub pointing to single-agent sub-projects.",
     "sources": [
@@ -836,7 +836,7 @@
     "last_push": "2026-03-06",
     "license": "none",
     "maintained": true,
-    "explainer": "A curated tracking list specifically for Multimodal Financial Foundation Models (MFFMs) — chart/table/text-aware financial foundation models like FinTral — companion to the 'Multimodal Financial Foundation Models: Progress, Prospects, and Challenges' survey (arXiv:2506.01973).",
+    "explainer": "A curated tracking list specifically for Multimodal Financial Foundation Models (MFFMs) \u2014 chart/table/text-aware financial foundation models like FinTral \u2014 companion to the 'Multimodal Financial Foundation Models: Progress, Prospects, and Challenges' survey (arXiv:2506.01973).",
     "good_at": "Focused index of the narrower multimodal-financial-foundation-model niche within the broader financial-LLM landscape.",
     "limitations": "Small, low-star tracking list; the field it surveys is itself nascent with few production-ready models.",
     "sources": [
@@ -967,7 +967,7 @@
     "maintained": false,
     "explainer": "FinTral (ACL Findings 2024) is a Mistral-7B-based multimodal financial LLM family handling text, numerical, tabular and image data, evaluated on a purpose-built benchmark of 9 tasks/25 datasets; the DPO+tools&retrieval variant reportedly beats GPT-3.5 on all tasks and GPT-4 on 5 of 9.",
     "good_at": "One of the few open multimodal (chart/table-aware, not just text) financial LLM benchmarks in this space.",
-    "limitations": "Minimal GitHub activity/adoption (single-digit stars) despite the strong paper results — code/checkpoints availability should be double-checked before relying on it.",
+    "limitations": "Minimal GitHub activity/adoption (single-digit stars) despite the strong paper results \u2014 code/checkpoints availability should be double-checked before relying on it.",
     "sources": [
       "https://github.com/UBC-NLP/fintral",
       "https://arxiv.org/abs/2402.10986"
@@ -1059,7 +1059,7 @@
     "last_push": "2026-09-20",
     "license": "MIT",
     "maintained": true,
-    "explainer": "A crypto screening tool that combines code-computed quant signals (from CoinGecko) with Jev-based news judgment (sentiment/catalyst/confirmed classification) — explicitly described by its author as screening, 'not a trading bot', a more conservative use of Jev than the direct-execution projects above.",
+    "explainer": "A crypto screening tool that combines code-computed quant signals (from CoinGecko) with Jev-based news judgment (sentiment/catalyst/confirmed classification) \u2014 explicitly described by its author as screening, 'not a trading bot', a more conservative use of Jev than the direct-execution projects above.",
     "good_at": "Illustrating a lower-risk application pattern: Jev as a news-classification filter feeding a human/other-system decision, rather than an autonomous executor.",
     "limitations": "Zero stars, brand new, unproven signal quality.",
     "sources": [
@@ -1078,7 +1078,7 @@
     "last_push": "2026-09-19",
     "license": "none",
     "maintained": true,
-    "explainer": "A 'paper-only' proof-of-concept researching trading signals derived from 12 independent Jev questions asked per market snapshot — explicitly framed as research, not a live or even backtested trading system.",
+    "explainer": "A 'paper-only' proof-of-concept researching trading signals derived from 12 independent Jev questions asked per market snapshot \u2014 explicitly framed as research, not a live or even backtested trading system.",
     "good_at": "Exploring how many independent, narrow Jev judgments can be combined per snapshot into a richer signal set.",
     "limitations": "Zero stars, explicitly paper/POC-only, no execution or even backtest component per its own description.",
     "sources": [
@@ -1564,7 +1564,7 @@
     "license": "NOASSERTION",
     "maintained": "archived",
     "explainer": "mlfinlab implements the techniques described in Marcos Lopez de Prado's 'Advances in Financial Machine Learning', including financial data structures (dollar/volume/tick bars), fractional differentiation, triple-barrier labeling, meta-labeling, sample-weighting for overlapping labels, and purged/embargoed cross-validation designed to avoid the leakage that plagues naive financial ML backtests. It was extremely influential in popularizing rigorous financial-ML methodology, though the open-source repo's most advanced features were eventually moved behind Hudson & Thames' commercial PortfolioLab/ArbitrageLab/etc. products, and the free repo itself is no longer actively updated.",
-    "good_at": "The canonical reference implementation of López de Prado's financial data structures, labeling and leakage-aware cross-validation techniques.",
+    "good_at": "The canonical reference implementation of L\u00f3pez de Prado's financial data structures, labeling and leakage-aware cross-validation techniques.",
     "limitations": "No longer actively maintained as free/open source, and many of the most advanced techniques from the book now live only in Hudson & Thames' paid products.",
     "sources": [
       "https://github.com/wilsonfreitas/awesome-quant"
@@ -3095,7 +3095,7 @@
     "maintained": true,
     "explainer": "The single most popular free Python market-data library, scraping/downloading Yahoo Finance's price history, fundamentals, dividends, splits, options chains, and financial statements for any ticker with no API key. It has survived multiple Yahoo backend redesigns (most notably the disruptive Feb 2025 change) thanks to an active maintenance community.",
     "good_at": "Zero-cost, zero-signup historical price and basic fundamentals data for prototyping, research, and education.",
-    "limitations": "Unofficial/scraping-based — breaks whenever Yahoo changes its backend, and is unsuitable for production systems needing guaranteed uptime or terms-of-service-compliant redistribution.",
+    "limitations": "Unofficial/scraping-based \u2014 breaks whenever Yahoo changes its backend, and is unsuitable for production systems needing guaranteed uptime or terms-of-service-compliant redistribution.",
     "sources": [
       "https://github.com/ranaroussi/yfinance"
     ]
@@ -3132,7 +3132,7 @@
     "maintained": true,
     "explainer": "A high-performance, open-source time-series database purpose-built for fast ingest and low-latency SQL queries over tick data, order books, trades, and post-trade analytics, storing data natively as (and now natively querying) Parquet files.",
     "good_at": "Extremely fast ingest and SQL analytics on high-volume tick/order-book data, often positioned as a practical open-source kdb+ alternative.",
-    "limitations": "Not a Python-native library — it's a standalone database server requiring separate deployment/operations, with SQL rather than a Python DSL as the primary interface.",
+    "limitations": "Not a Python-native library \u2014 it's a standalone database server requiring separate deployment/operations, with SQL rather than a Python DSL as the primary interface.",
     "sources": [
       "https://github.com/questdb/questdb",
       "https://www.timestored.com/data/questdb-for-tick-data-2025"
@@ -3151,7 +3151,7 @@
     "maintained": true,
     "explainer": "A widely-used, high-star general news and article full-text/metadata extraction library (not finance-specific) that underpins many custom financial-news scraping and sentiment pipelines by handling article discovery, boilerplate removal, and metadata parsing across arbitrary news sites.",
     "good_at": "Robust full-text extraction and metadata parsing from almost any news site, a common building block before running FinBERT or other sentiment models on scraped articles.",
-    "limitations": "Not finance-aware out of the box — no ticker tagging or financial-sentiment scoring; that logic must be added on top.",
+    "limitations": "Not finance-aware out of the box \u2014 no ticker tagging or financial-sentiment scoring; that logic must be added on top.",
     "sources": [
       "https://github.com/codelucas/newspaper"
     ]
@@ -3241,7 +3241,7 @@
     "maintained": false,
     "explainer": "The original Man Group tick/time-series datastore, built on top of MongoDB, that ArcticDB was designed to succeed. Still widely referenced and used in older production systems.",
     "good_at": "Battle-tested MongoDB-backed tick storage for teams already running Mongo infrastructure.",
-    "limitations": "In maintenance mode — Man Group's active development effort has moved to ArcticDB.",
+    "limitations": "In maintenance mode \u2014 Man Group's active development effort has moved to ArcticDB.",
     "sources": [
       "https://github.com/man-group/arctic"
     ]
@@ -3564,7 +3564,7 @@
     "last_push": "2023-11-30",
     "license": "GPL-3.0",
     "maintained": false,
-    "explainer": "Python framework for retrieving GDELT (Global Database of Events, Language, and Tone) v1/v2 data — a massive, free, 15-minute-updated global news-event and tone database spanning over 100 languages — useful as a macro/geopolitical alternative-data source for cross-asset and country-level signals.",
+    "explainer": "Python framework for retrieving GDELT (Global Database of Events, Language, and Tone) v1/v2 data \u2014 a massive, free, 15-minute-updated global news-event and tone database spanning over 100 languages \u2014 useful as a macro/geopolitical alternative-data source for cross-asset and country-level signals.",
     "good_at": "Free access to an enormous, continuously-updated global news-event and sentiment/tone database far beyond company-specific headlines.",
     "limitations": "GDELT's raw data volume and noise require significant downstream filtering to be useful for single-stock signals; client unmaintained since 2023.",
     "sources": [
@@ -3692,7 +3692,7 @@
     "maintained": true,
     "explainer": "A Python news aggregator focused specifically on business and market news sources, part of a broader well-regarded series of finance-API tooling by the same author (Sigma Coding).",
     "good_at": "Consolidating multiple business-news RSS/API sources into one normalized feed for downstream sentiment scoring.",
-    "limitations": "Aggregation only — no built-in sentiment scoring; needs to be paired with a model like FinBERT.",
+    "limitations": "Aggregation only \u2014 no built-in sentiment scoring; needs to be paired with a model like FinBERT.",
     "sources": [
       "https://github.com/areed1192/finance-news-aggregator"
     ]
@@ -3728,7 +3728,7 @@
     "maintained": true,
     "explainer": "Official example code published by the SEC itself (sec-gov org) demonstrating how to load and analyze the DERA Financial Statement and Notes Data Sets with pandas. Serves as the canonical reference implementation that community tools like secfsdstools build on.",
     "good_at": "Ground-truth reference for correctly interpreting SEC's own bulk data set schema.",
-    "limitations": "Educational example scripts, not a packaged/maintained library — needs to be adapted for production use.",
+    "limitations": "Educational example scripts, not a packaged/maintained library \u2014 needs to be adapted for production use.",
     "sources": [
       "https://github.com/sec-gov/python-for-dera-financial-datasets"
     ]
@@ -3837,7 +3837,7 @@
     "maintained": true,
     "explainer": "Built on top of sec-edgar-downloader, adding a more ergonomic search-and-glob-pattern interface for finding and downloading specific filing documents (e.g., only the primary 10-K document, not exhibits).",
     "good_at": "Fine-grained control over which documents within a filing package get downloaded, saving bandwidth/storage.",
-    "limitations": "Thin wrapper — inherits any limitations of the underlying sec-edgar-downloader.",
+    "limitations": "Thin wrapper \u2014 inherits any limitations of the underlying sec-edgar-downloader.",
     "sources": [
       "https://github.com/Elijas/sec-downloader"
     ]
@@ -3855,7 +3855,7 @@
     "maintained": true,
     "explainer": "Official Python client for QuiverQuant, an alternative-data aggregator exposing congressional trading, corporate lobbying, government contracts, patents, off-exchange (dark-pool) short volume, Wikipedia page-view interest, Reddit/WallStreetBets mentions, and insider transactions all mapped to tickers through one API and token.",
     "good_at": "One-stop access to a very wide basket of alt-data signals (congress, lobbying, WSB, dark pools, patents) that would otherwise require building a dozen separate scrapers.",
-    "limitations": "The underlying QuiverQuant service is a paid product (from ~$10/month) — the open client is just the access layer, not the free data itself.",
+    "limitations": "The underlying QuiverQuant service is a paid product (from ~$10/month) \u2014 the open client is just the access layer, not the free data itself.",
     "sources": [
       "https://github.com/Quiver-Quantitative/python-api"
     ]
@@ -3873,7 +3873,7 @@
     "maintained": false,
     "explainer": "A pandas-friendly Python interface to IEX and IEX Cloud APIs, supporting streaming, premium data, points/economic data, and technical indicators, with transparent request caching to conserve API credits.",
     "good_at": "Historically strong, well-documented client covering equities, options, and economic data in one package.",
-    "limitations": "IEX Cloud (the hosted API this wraps) shut down in August 2024, so this client has no functioning backend to call against anymore — kept here only as a historical/reference entry.",
+    "limitations": "IEX Cloud (the hosted API this wraps) shut down in August 2024, so this client has no functioning backend to call against anymore \u2014 kept here only as a historical/reference entry.",
     "sources": [
       "https://github.com/iexcloud/pyEX"
     ]
@@ -3981,7 +3981,7 @@
     "maintained": false,
     "explainer": "Official English-language tutorials for DolphinDB, a distributed time-series database and programming language commonly marketed as an open(-core) alternative to kdb+ for tick data storage, streaming, and quantitative analytics, with a free community edition.",
     "good_at": "kdb+-style vectorized time-series analytics without the kdb+ licensing cost, including built-in streaming engines for real-time tick processing.",
-    "limitations": "DolphinDB itself (the database engine) is not fully open source — the community edition has scale limits, and this repo is only the tutorials, not the engine.",
+    "limitations": "DolphinDB itself (the database engine) is not fully open source \u2014 the community edition has scale limits, and this repo is only the tutorials, not the engine.",
     "sources": [
       "https://github.com/dolphindb/Tutorials_EN"
     ]
@@ -7267,7 +7267,7 @@
     "last_push": "2026-09-18",
     "license": "MIT",
     "maintained": true,
-    "explainer": "A community-maintained TypeScript client targeting Polymarket's V2 CLOB, filling the gap left by the official clob-client's archival. Fast-growing star count in 2026 suggests it has become a de facto successor for TS developers needing current CLOB v2 support. Note this is published under the 'dev-polymarket' org, not the official 'Polymarket' org — verify authenticity before trusting it with funds.",
+    "explainer": "A community-maintained TypeScript client targeting Polymarket's V2 CLOB, filling the gap left by the official clob-client's archival. Fast-growing star count in 2026 suggests it has become a de facto successor for TS developers needing current CLOB v2 support. Note this is published under the 'dev-polymarket' org, not the official 'Polymarket' org \u2014 verify authenticity before trusting it with funds.",
     "good_at": "Up-to-date TypeScript access to CLOB v2 features not present in the archived official client.",
     "limitations": "Unofficial third-party org; not vetted or endorsed by Polymarket, so extra scrutiny is warranted before production use.",
     "sources": [
@@ -8451,7 +8451,7 @@
     "last_push": "2026-10-21",
     "license": "MIT",
     "maintained": "active",
-    "explainer": "The official Python client for SiftingIO’s hosted market-data API. Synchronous and asynchronous clients retrieve real-time data through REST or WebSocket and historical OHLCV through REST for US stocks and ETFs, forex, commodities and crypto. The client includes cursor pagination, request retries and WebSocket reconnection. SDK code is MIT-licensed; the service and underlying market data have separate access and licence terms.",
+    "explainer": "The official Python client for SiftingIO\u2019s hosted market-data API. Synchronous and asynchronous clients retrieve real-time data through REST or WebSocket and historical OHLCV through REST for US stocks and ETFs, forex, commodities and crypto. The client includes cursor pagination, request retries and WebSocket reconnection. SDK code is MIT-licensed; the service and underlying market data have separate access and licence terms.",
     "good_at": "Reading market prices and historical bars into Python notebooks, research scripts and application pipelines using a documented client.",
     "limitations": "An account and API key are required; the limited free plan and paid plans have request and usage limits, and instrument history and granularity vary.",
     "sources": [
@@ -8473,13 +8473,13 @@
     "maintained": "active",
     "explainer": "A local research dashboard and CLI for US equities that turns Alpaca IEX or Yahoo Finance candles into typed BUY/HOLD/SELL preferences, with Jev as the default decision model and other providers selectable. An optional deterministic risk engine checks proposed trades against user-supplied portfolio limits, and paper trades are simulated in the browser. The repository publishes checksummed backtest artifacts with reality checks, CSCV probability of backtest overfitting and deflated Sharpe ratios. It never places orders.",
     "good_at": "Signal-only Jev research with a deterministic risk gate and reproducible, overfitting-aware backtest reporting.",
-    "limitations": "Days-old, low-star project; its own published Jan–Jun 2026 backtest trails SPY buy-and-hold, and model requests can incur API charges.",
+    "limitations": "Days-old, low-star project; its own published Jan\u2013Jun 2026 backtest trails SPY buy-and-hold, and model requests can incur API charges.",
     "sources": [
       "https://github.com/kingabzpro/FastTrade-AI"
     ]
   },
   {
-    "name": "Siebly exchange SDKs (binance, bybit-api, okx-api, …)",
+    "name": "Siebly exchange SDKs (binance, bybit-api, okx-api, \u2026)",
     "url": "https://github.com/sieblyio/binance",
     "section": "live_trading",
     "category": "crypto-bot",
@@ -8489,7 +8489,7 @@
     "last_push": "2026-11-09",
     "license": "MIT",
     "maintained": "active",
-    "explainer": "A family of exchange-specific Node.js/TypeScript SDKs maintained under the sieblyio organisation, covering Binance, Bybit, OKX, Bitget, Gate, KuCoin, Coinbase, Kraken, HTX and Hyperliquid. Each package wraps that venue's REST, WebSocket and WebSocket-API surfaces with request signing, heartbeats, automatic reconnect and resubscribe, and full type declarations. Star counts vary widely by package (binance ≈930, bybit-api ≈350, okx-api ≈170, the rest under 100).",
+    "explainer": "A family of exchange-specific Node.js/TypeScript SDKs maintained under the sieblyio organisation, covering Binance, Bybit, OKX, Bitget, Gate, KuCoin, Coinbase, Kraken, HTX and Hyperliquid. Each package wraps that venue's REST, WebSocket and WebSocket-API surfaces with request signing, heartbeats, automatic reconnect and resubscribe, and full type declarations. Star counts vary widely by package (binance \u2248930, bybit-api \u2248350, okx-api \u2248170, the rest under 100).",
     "good_at": "Using one venue's full native API, including WebSocket streams and newer endpoints, from a Node/TypeScript bot.",
     "limitations": "One package per exchange with no unified cross-venue interface like ccxt; Node/TypeScript only.",
     "sources": [
@@ -8497,6 +8497,24 @@
       "https://github.com/sieblyio/binance",
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
+    ]
+  },
+  {
+    "name": "free-wheel-strategy-google-sheet",
+    "url": "https://github.com/uhbuhb/free-wheel-strategy-google-sheet",
+    "section": "options",
+    "category": "other",
+    "subcategory": "strategy-visualizer",
+    "language": "Google Sheets",
+    "stars": 0,
+    "last_push": "2026-12-22",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "An MIT-licensed Google Sheets template for tracking wheel strategy trades (cash-secured puts and covered calls). Each row draws a chart of that option contract's price history with the built-in =IMAGE() function, pointed at chart images from deepinthe.money, and links to a replay of the position.",
+    "good_at": "Seeing what each open put or call did over time while held, inside a spreadsheet tracker.",
+    "limitations": "Chart images come from the hosted deepinthe.money service; the repo itself holds the template documentation rather than chart-rendering code.",
+    "sources": [
+      "https://github.com/uhbuhb/free-wheel-strategy-google-sheet"
     ]
   }
 ]
