@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-469-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -16,7 +16,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 ## Contents
 
 - 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
-- ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
+- ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 73 projects
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
@@ -280,6 +280,8 @@ Use **NautilusTrader** or **LEAN** when you want a full engine with IBKR adapter
 | [**tradier-python (phileaton)**](https://github.com/phileaton/tradier-python) | 20 | Python | ⚪ | Straightforward REST access to Tradier accounts/orders for options-focused retail bots. |
 | [**uvatradier**](https://github.com/thammo4/uvatradier) | 20 | Python | ⚪ | Simplified account/order/quote handling for Tradier-based retail options and equities bots. |
 | [**PyTraderMT4-MT5**](https://github.com/dizengoff/PyTraderMT4-MT5) | 20 | MQL5 | ⚪ | Bridging both legacy MT4 and current MT5 platforms to Python with minimal MQL setup for retail FX bots. |
+| [**tradovate-client**](https://github.com/QuantQJ/tradovate-client) | 0 | Python | 🟢 | Reading Tradovate accounts, placing futures orders and streaming account events or market data from Python. |
+| [**anybroker**](https://github.com/QuantQJ/anybroker) | 0 | Python | 🟢 | Using the same Python order code across futures, equities and crypto brokers, or routing TradingView alerts to them. |
 
 ### Execution & OMS
 
