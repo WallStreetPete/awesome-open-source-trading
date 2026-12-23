@@ -445,6 +445,12 @@ Trading Strategy (tradingstrategy.ai) is a market data, backtesting, live tradin
 ✅ *Good at:* The most complete open option for backtesting DeFi/DEX trading strategies with real on-chain historical data.  
 ⚠️ *Limitations:* Focused specifically on DeFi/on-chain markets, so it doesn't help with traditional equities/futures/FX backtesting.
 
+**[GigaBTC](https://github.com/gigabtc-research/gigabtc-model)** · Python · ★ 0 · last push 2026-12-23  
+GigaBTC v1.02 is an open-source (MIT), strictly causal walk-forward model for long-horizon Bitcoin (BTC/USD) forecasting from 1 month to 19 years. Its central estimator blends an anchored damped halving-cycle component with a median (L1) power-law plus damped phase oscillator, and a non-parametric 80% corridor is built from pooled out-of-sample walk-forward errors. The repository ships the benchmark harness and release-synced indicator ports for TradingView (Pine Script v6), GoCharting (Lipi v2), MetaTrader 5 (MQL5) and QuantConnect, each checked for numerical parity against the Python reference.
+
+✅ *Good at:* Reproducible walk-forward research on Bitcoin cycle and long-horizon price forecasting, with frozen out-of-sample benchmarks and parity-checked indicator ports across charting platforms.  
+⚠️ *Limitations:* Focused on Bitcoin only; a statistical research model, not a trading or execution system, and historical walk-forward performance does not guarantee future results.
+
 </details>
 
 ## Factor research
