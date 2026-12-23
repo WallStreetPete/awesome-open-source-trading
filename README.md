@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -15,7 +15,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 
 ## Contents
 
-- 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
+- 🧪 [Backtesting & quant research](#backtesting--quant-research) — 111 projects
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
@@ -137,6 +137,7 @@ If you want the same strategy code to run in backtest and live, start with **Nau
 | [**AlphaPy**](https://github.com/ScottfreeLLC/AlphaPy) | 1.8k | Python | 🟢 | Good for quickly standing up an AutoML pipeline for return/direction prediction without hand-rolling feature engineering and model-selection code. |
 | [**QuantSoftware Toolkit**](https://github.com/QuantSoftware/QuantSoftwareToolkit) | 480 | HTML | 🔴 | Historical interest for those following the original Georgia Tech CS7646 course materials. |
 | [**Trading Strategy (tradingstrategy.ai)**](https://github.com/tradingstrategy-ai/getting-started) | 250 | Jupyter Notebook | 🟢 | The most complete open option for backtesting DeFi/DEX trading strategies with real on-chain historical data. |
+| [**GigaBTC**](https://github.com/gigabtc-research/gigabtc-model) | 0 | Python | 🟢 | Reproducible walk-forward research on Bitcoin cycle and long-horizon price forecasting, with frozen out-of-sample benchmarks and parity-checked indicator ports across charting platforms. |
 
 ### Factor research
 
