@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -15,7 +15,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 
 ## Contents
 
-- 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
+- 🧪 [Backtesting & quant research](#backtesting--quant-research) — 111 projects
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
@@ -210,6 +210,7 @@ If you want the same strategy code to run in backtest and live, start with **Nau
 | [**je-suis-tm/quant-trading**](https://github.com/je-suis-tm/quant-trading) | 10.8k | Python | 🟢 | Great as a library of worked strategy examples to learn from or adapt, especially for classic technical/statistical-arbitrage strategy patterns. |
 | [**mplfinance**](https://github.com/matplotlib/mplfinance) | 4.4k | Python | 🟡 | The standard choice for producing publication-quality candlestick/OHLC charts from pandas OHLCV data in Python. |
 | [**finplot**](https://github.com/highfestiva/finplot) | 1.2k | Python | 🟢 | Good for fast, interactive charting of large historical datasets during backtest research, where matplotlib feels sluggish. |
+| [**pine-strategies-backtested**](https://github.com/xozxro/pine-strategies-backtested) | 1 | Pine Script | 🟢 | Showing negative and mixed results next to the source, so a reader can rerun a Pine strategy and compare it with buy and hold. |
 
 [⬆ back to top](#contents)
 

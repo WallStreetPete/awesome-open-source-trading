@@ -693,4 +693,10 @@ finplot is a performant, effortless finance-plotting library for Python built on
 ✅ *Good at:* Good for fast, interactive charting of large historical datasets during backtest research, where matplotlib feels sluggish.  
 ⚠️ *Limitations:* Smaller feature set and community than mplfinance or full charting platforms like TradingView's Lightweight Charts.
 
+**[pine-strategies-backtested](https://github.com/xozxro/pine-strategies-backtested)** · Pine Script · ★ 1 · last push 2026-12-24  
+pine-strategies-backtested is a repo of Pine Script v6 strategy and indicator source files, each paired with the numbers from running that exact file. The README lists twelve named strategies on daily bars and ten classic rules on SPY over 2016-12-20 to 2026-12-16 (2,511 bars), with costs on, plus five indicators and the results as CSV. Each script opens in the Sidechair browser Pine editor, so a reader can rerun it without a TradingView plan. The README reports that four of the twelve named strategies made money on daily bars to Dec 23, 2026.
+
+✅ *Good at:* Showing negative and mixed results next to the source, so a reader can rerun a Pine strategy and compare it with buy and hold.  
+⚠️ *Limitations:* Figures come from the Sidechair Pine engine and can differ from TradingView's; the sample is daily bars on a few markets, and the repo is new with little outside use.
+
 </details>

@@ -8498,5 +8498,23 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "pine-strategies-backtested",
+    "url": "https://github.com/xozxro/pine-strategies-backtested",
+    "section": "backtesting",
+    "category": "other",
+    "subcategory": "Pine Script v6 strategies with published backtest results",
+    "language": "Pine Script",
+    "stars": 1,
+    "last_push": "2026-12-24",
+    "license": "MIT",
+    "maintained": true,
+    "explainer": "pine-strategies-backtested is a repo of Pine Script v6 strategy and indicator source files, each paired with the numbers from running that exact file. The README lists twelve named strategies on daily bars and ten classic rules on SPY over 2016-12-20 to 2026-12-16 (2,511 bars), with costs on, plus five indicators and the results as CSV. Each script opens in the Sidechair browser Pine editor, so a reader can rerun it without a TradingView plan. The README reports that four of the twelve named strategies made money on daily bars to Dec 23, 2026.",
+    "good_at": "Showing negative and mixed results next to the source, so a reader can rerun a Pine strategy and compare it with buy and hold.",
+    "limitations": "Figures come from the Sidechair Pine engine and can differ from TradingView's; the sample is daily bars on a few markets, and the repo is new with little outside use.",
+    "sources": [
+      "https://github.com/xozxro/pine-strategies-backtested"
+    ]
   }
 ]
