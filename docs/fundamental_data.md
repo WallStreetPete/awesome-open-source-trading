@@ -472,6 +472,12 @@ An advanced, actively-maintained free stock screener for India's NSE exchange, i
 ✅ *Good at:* Deep coverage of NSE-specific breakout and consolidation screening logic, filling a gap most US-centric screeners don't cover.  
 ⚠️ *Limitations:* India/NSE-focused only, not useful out-of-the-box for US or other-market fundamental screening.
 
+**[US Stock RS VCP Radar](https://github.com/farapril/-us-stock-rs-vcp-radar-)** · Python · ★ 0 · last push 2026-12-23  
+A free, MIT-licensed Python script (free_trend_template_lite.py) that screens U.S. equities with Mark Minervini's 8-point Trend Template. It ranks stocks by an IBD-style weighted 12-month relative strength percentile, computed within the evaluated universe, and prints a RISK-ON / RISK-OFF banner based on whether QQQ and SPY are above or below their 200-day SMAs. By default it runs on 10 sample tickers, and a custom list can be passed with --tickers. A companion live daily radar at https://rs-vcp-radar.apps.grok.bot publishes daily relative strength and VCP (Volatility Contraction Pattern) screening snapshots.
+
+✅ *Good at:* Quick terminal checks of Minervini Trend Template pass/fail, RS percentile and the QQQ/SPY 200-SMA market regime for U.S. growth stocks.  
+⚠️ *Limitations:* The free script scores only the Trend Template, RS percentile and regime; VCP scoring, the full 56-stock universe and backtesting are part of a separate paid toolkit, and the default universe is 10 sample stocks.
+
 </details>
 
 ## Other

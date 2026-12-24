@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -20,7 +20,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 - 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
-- 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
+- 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 74 projects
 - 📚 [Strategy research papers](#strategy-research-papers) — 113 papers
 - 🧭 [Methodology & caveats](#methodology--caveats)
 - 🤝 [Contributing](#contributing)
@@ -934,6 +934,7 @@ SEC filings, valuation, transcripts, ownership, market-data SDKs, tick storage, 
 | [**finvizfinance**](https://github.com/lit26/finvizfinance) | 1.7k | Python | 🟢 | Very quick fundamental screening (P/E, margins, growth, etc.) plus a bonus insider-trading feed, all from Finviz's well-curated free data. |
 | [**TradingView-Screener**](https://github.com/shner-elmo/TradingView-Screener) | 1.3k | Python | 🟢 | Access to TradingView's very broad global fundamentals+technicals screening fields without needing a scraping layer of your own. |
 | [**PKScreener**](https://github.com/pkjmesra/PKScreener) | 397 | Python | 🟢 | Deep coverage of NSE-specific breakout and consolidation screening logic, filling a gap most US-centric screeners don't cover. |
+| [**US Stock RS VCP Radar**](https://github.com/farapril/-us-stock-rs-vcp-radar-) | 0 | Python | 🟢 | Quick terminal checks of Minervini Trend Template pass/fail, RS percentile and the QQQ/SPY 200-SMA market regime for U.S. growth stocks. |
 
 ### Other
 

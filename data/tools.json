@@ -3464,6 +3464,25 @@
     ]
   },
   {
+    "name": "US Stock RS VCP Radar",
+    "url": "https://github.com/farapril/-us-stock-rs-vcp-radar-",
+    "section": "fundamental_data",
+    "category": "screener",
+    "subcategory": "US equity Minervini Trend Template & relative strength screener",
+    "language": "Python",
+    "stars": 0,
+    "last_push": "2026-12-23",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "A free, MIT-licensed Python script (free_trend_template_lite.py) that screens U.S. equities with Mark Minervini's 8-point Trend Template. It ranks stocks by an IBD-style weighted 12-month relative strength percentile, computed within the evaluated universe, and prints a RISK-ON / RISK-OFF banner based on whether QQQ and SPY are above or below their 200-day SMAs. By default it runs on 10 sample tickers, and a custom list can be passed with --tickers. A companion live daily radar at https://rs-vcp-radar.apps.grok.bot publishes daily relative strength and VCP (Volatility Contraction Pattern) screening snapshots.",
+    "good_at": "Quick terminal checks of Minervini Trend Template pass/fail, RS percentile and the QQQ/SPY 200-SMA market regime for U.S. growth stocks.",
+    "limitations": "The free script scores only the Trend Template, RS percentile and regime; VCP scoring, the full 56-stock universe and backtesting are part of a separate paid toolkit, and the default universe is 10 sample stocks.",
+    "sources": [
+      "https://github.com/farapril/-us-stock-rs-vcp-radar-",
+      "https://rs-vcp-radar.apps.grok.bot"
+    ]
+  },
+  {
     "name": "python-edgar",
     "url": "https://github.com/edgarminers/python-edgar",
     "section": "fundamental_data",
