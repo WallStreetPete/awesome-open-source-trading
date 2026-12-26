@@ -228,6 +228,12 @@ A type-safe TypeScript client wrapping Polymarket's Gamma API (the read-oriented
 ✅ *Good at:* Typed, ergonomic access to Polymarket's Gamma metadata API for TypeScript projects.  
 ⚠️ *Limitations:* Covers only the read-only Gamma API, not CLOB trading.
 
+**[tibo-official/polyedge-audit](https://github.com/tibo-official/polyedge-audit)** · Python · ★ 0 · last push 2026-12-26  
+Read-only, zero-dependency Python 3.9+ CLI that audits Polymarket Data API v2 wallets and live CLOB order books using only unauthenticated public GET endpoints. It checks per-condition share-flow conservation to flag SPLIT/MERGE/NegRisk CONVERSION recycling noise, evaluates six directional copy-trading eligibility rules with conservative quadratic taker-fee drag bounds, and walks live /book depth to measure size-dependent VWAP slippage plus Gamma taker fees. Includes offline standard-library recompute bundles with SHA-256 verification.
+
+✅ *Good at:* Filtering non-directional SPLIT/MERGE/CONVERSION leaderboard noise and quantifying live CLOB order-book slippage plus dynamic taker fees with zero external dependencies.  
+⚠️ *Limitations:* Audits only the most recent 100 Data API v2 activity events per wallet by default and does not mark unredeemed open losing positions to market.
+
 </details>
 
 ## Cross-venue & unified SDKs
