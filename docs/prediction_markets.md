@@ -228,6 +228,12 @@ A type-safe TypeScript client wrapping Polymarket's Gamma API (the read-oriented
 ✅ *Good at:* Typed, ergonomic access to Polymarket's Gamma metadata API for TypeScript projects.  
 ⚠️ *Limitations:* Covers only the read-only Gamma API, not CLOB trading.
 
+**[sharp-poly-cli](https://github.com/adityawirawan002/sharp-poly-cli)** · JavaScript · ★ 0 · last push 2026-12-27  
+Zero-dependency Node.js CLI and 11-tool stdio MCP server for Polymarket CLOB V2 market research and non-custodial order preparation. Supports whale wallet convergence scanning, live UMA Optimistic Oracle dispute monitoring, orderbook expected-value and Kelly sizing calculations, and perpetuals funding-rate lookups across 89 markets. Read-only queries run without API keys, while order signing stays local.
+
+✅ *Good at:* Combining read-only Polymarket whale/UMA oracle monitoring and CLOB V2 orderbook analytics in a single zero-dependency CLI and MCP server.  
+⚠️ *Limitations:* Early-stage single-maintainer repo with no external GitHub stars yet; live order execution still requires a user-supplied Polymarket CLOB V2 signing setup.
+
 </details>
 
 ## Cross-venue & unified SDKs
