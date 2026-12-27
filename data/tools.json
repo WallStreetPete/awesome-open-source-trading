@@ -8498,5 +8498,23 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "sharp-poly-cli",
+    "url": "https://github.com/adityawirawan002/sharp-poly-cli",
+    "section": "prediction_markets",
+    "category": "polymarket",
+    "subcategory": "cli-and-mcp-server",
+    "language": "JavaScript",
+    "stars": 0,
+    "last_push": "2026-12-27",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "Zero-dependency Node.js CLI and 11-tool stdio MCP server for Polymarket CLOB V2 market research and non-custodial order preparation. Supports whale wallet convergence scanning, live UMA Optimistic Oracle dispute monitoring, orderbook expected-value and Kelly sizing calculations, and perpetuals funding-rate lookups across 89 markets. Read-only queries run without API keys, while order signing stays local.",
+    "good_at": "Combining read-only Polymarket whale/UMA oracle monitoring and CLOB V2 orderbook analytics in a single zero-dependency CLI and MCP server.",
+    "limitations": "Early-stage single-maintainer repo with no external GitHub stars yet; live order execution still requires a user-supplied Polymarket CLOB V2 signing setup.",
+    "sources": [
+      "https://github.com/adityawirawan002/sharp-poly-cli"
+    ]
   }
 ]
