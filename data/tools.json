@@ -8498,5 +8498,24 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "aiquantnav-guides",
+    "url": "https://github.com/tomyin1314/aiquantnav-guides",
+    "section": "ai_agents",
+    "category": "other",
+    "subcategory": "curated list: bilingual quant & AI trading guides",
+    "language": "n/a",
+    "stars": 0,
+    "last_push": "2026-12-27",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "A bilingual (English and Chinese) MIT-licensed companion repository of open-source quantitative trading and financial LLM agent guides covering backtesting maintenance health, China A-share and global market data APIs (AKShare, Tushare, OpenBB, EODHD), portfolio optimization libraries, and agent frameworks (TradingAgents, TradingAgents-CN, Qlib, Vibe-Trading). Paired with the free searchable web index at aiquantnav.com that tracks GitHub commit freshness and licenses across 700+ repositories.",
+    "good_at": "Cross-ecosystem bilingual (EN/CN) framework comparisons and spotting stale or archived quant repositories before starting a project.",
+    "limitations": "New low-star companion repo focused on curation and guides rather than providing its own backtesting or execution engine.",
+    "sources": [
+      "https://github.com/tomyin1314/aiquantnav-guides",
+      "https://aiquantnav.com/en/guides/aiquantnav-vs-quant-directories"
+    ]
   }
 ]
