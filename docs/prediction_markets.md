@@ -298,6 +298,12 @@ A cross-platform arbitrage tool spanning Kalshi, Polymarket, Limitless Exchange,
 ✅ *Good at:* Rare inclusion of ForecastEx/IBKR alongside the usual crypto-native prediction venues.  
 ⚠️ *Limitations:* Very low visibility/adoption (no stars) and ForecastEx integration requires an IBKR account and its API constraints.
 
+**[Polymarket & Kalshi Arbitrage MCP](https://github.com/Maffiay/polymarket-kalshi-arbitrage-mcp)** · JavaScript · ★ 0 · last push 2026-12-27  
+An MIT-licensed zero-dependency browser arbitrage calculator and n8n alert workflow pack paired with a hosted Streamable HTTP MCP server comparing live Polymarket Gamma and Kalshi Trade v2 public market odds. The browser tool implements Kalshi's exact 0.07 * P * (1 - P) quadratic fee curve alongside Polymarket execution costs to compute fee-adjusted net cross-venue spreads offline without sign-up.
+
+✅ *Good at:* Deterministic cross-venue net-spread and Kalshi quadratic fee math in the browser plus turnkey MCP/n8n market snapshots over official public APIs.  
+⚠️ *Limitations:* The open-source repository covers the client-side fee calculator, schemas, and n8n workflows while the hosted Streamable HTTP MCP runtime runs on Apify (free tier + pay-per-event) and does not execute live trades.
+
 </details>
 
 ## Forecasting agents

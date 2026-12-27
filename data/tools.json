@@ -8498,5 +8498,24 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "Polymarket & Kalshi Arbitrage MCP",
+    "url": "https://github.com/Maffiay/polymarket-kalshi-arbitrage-mcp",
+    "section": "prediction_markets",
+    "category": "cross-venue",
+    "subcategory": "arbitrage-calculator-and-mcp",
+    "language": "JavaScript",
+    "stars": 0,
+    "last_push": "2026-12-27",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "An MIT-licensed zero-dependency browser arbitrage calculator and n8n alert workflow pack paired with a hosted Streamable HTTP MCP server comparing live Polymarket Gamma and Kalshi Trade v2 public market odds. The browser tool implements Kalshi's exact 0.07 * P * (1 - P) quadratic fee curve alongside Polymarket execution costs to compute fee-adjusted net cross-venue spreads offline without sign-up.",
+    "good_at": "Deterministic cross-venue net-spread and Kalshi quadratic fee math in the browser plus turnkey MCP/n8n market snapshots over official public APIs.",
+    "limitations": "The open-source repository covers the client-side fee calculator, schemas, and n8n workflows while the hosted Streamable HTTP MCP runtime runs on Apify (free tier + pay-per-event) and does not execute live trades.",
+    "sources": [
+      "https://github.com/Maffiay/polymarket-kalshi-arbitrage-mcp",
+      "https://maffiay.github.io/polymarket-kalshi-arbitrage-mcp/"
+    ]
   }
 ]
