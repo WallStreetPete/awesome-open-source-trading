@@ -418,4 +418,10 @@ A curated tracking list specifically for Multimodal Financial Foundation Models 
 ✅ *Good at:* Focused index of the narrower multimodal-financial-foundation-model niche within the broader financial-LLM landscape.  
 ⚠️ *Limitations:* Small, low-star tracking list; the field it surveys is itself nascent with few production-ready models.
 
+**[aiquantnav-guides](https://github.com/tomyin1314/aiquantnav-guides)** · n/a · ★ 0 · last push 2026-12-27  
+A bilingual (English and Chinese) MIT-licensed companion repository of open-source quantitative trading and financial LLM agent guides covering backtesting maintenance health, China A-share and global market data APIs (AKShare, Tushare, OpenBB, EODHD), portfolio optimization libraries, and agent frameworks (TradingAgents, TradingAgents-CN, Qlib, Vibe-Trading). Paired with the free searchable web index at aiquantnav.com that tracks GitHub commit freshness and licenses across 700+ repositories.
+
+✅ *Good at:* Cross-ecosystem bilingual (EN/CN) framework comparisons and spotting stale or archived quant repositories before starting a project.  
+⚠️ *Limitations:* New low-star companion repo focused on curation and guides rather than providing its own backtesting or execution engine.
+
 </details>
