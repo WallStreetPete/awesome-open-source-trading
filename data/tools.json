@@ -8498,5 +8498,23 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "ticklab",
+    "url": "https://github.com/Mine-FNL/ticklab",
+    "section": "backtesting",
+    "category": "backtesting-engine",
+    "subcategory": "Uniswap V3 concentrated-liquidity LP backtesting and risk analytics",
+    "language": "TypeScript",
+    "stars": 0,
+    "last_push": "2026-12-27",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "ticklab is a backtesting and risk-analytics workbench for Uniswap V3 concentrated-liquidity LP strategies. It replays positions against historical pool data and computes VaR/CVaR, Sharpe, Sortino and Calmar metrics, and it ships a self-validation harness that checks its own numbers. It is a local TypeScript/Node workbench rather than a hosted service, and it is not published to npm, so it installs from a clone. The project was created in September 2026 and has no external users and no independent review.",
+    "good_at": "Reproducible LP risk numbers for Uniswap V3 positions, with a validation harness that makes the metrics auditable.",
+    "limitations": "Covers Uniswap V3 concentrated-liquidity LP strategies only, has 0 GitHub stars and no independent review, and is not published to npm.",
+    "sources": [
+      "https://github.com/Mine-FNL/ticklab"
+    ]
   }
 ]

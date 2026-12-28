@@ -387,6 +387,12 @@ OpenBacktesting is a Python framework for single-asset historical backtesting. S
 ✅ *Good at:* Inspecting individual historical strategy runs and comparing parameter settings in Python.  
 ⚠️ *Limitations:* Early-stage project with a short public track record; it does not provide live execution or a multi-asset portfolio account.
 
+**[ticklab](https://github.com/Mine-FNL/ticklab)** · TypeScript · ★ 0 · last push 2026-12-27  
+ticklab is a backtesting and risk-analytics workbench for Uniswap V3 concentrated-liquidity LP strategies. It replays positions against historical pool data and computes VaR/CVaR, Sharpe, Sortino and Calmar metrics, and it ships a self-validation harness that checks its own numbers. It is a local TypeScript/Node workbench rather than a hosted service, and it is not published to npm, so it installs from a clone. The project was created in September 2026 and has no external users and no independent review.
+
+✅ *Good at:* Reproducible LP risk numbers for Uniswap V3 positions, with a validation harness that makes the metrics auditable.  
+⚠️ *Limitations:* Covers Uniswap V3 concentrated-liquidity LP strategies only, has 0 GitHub stars and no independent review, and is not published to npm.
+
 </details>
 
 ## Research platforms
