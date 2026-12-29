@@ -408,6 +408,12 @@ A Python script for collecting, analyzing, and visualizing prediction-market dat
 ✅ *Good at:* Rare single tool spanning four venues including the less-covered PredictIt and Limitless Exchange.  
 ⚠️ *Limitations:* Low visibility/adoption (single-digit stars); scope and data depth are modest relative to the larger dataset projects.
 
+**[preddata-sdk](https://github.com/sardaukardsb/preddata-sdk)** · Python · ★ 0 · last push 2026-12-29  
+The Python client reads prediction market data from Parquet. It can replay local book updates. The catalog reports file sizes before download.
+
+✅ *Good at:* Checking historical quotes for one outcome token.  
+⚠️ *Limitations:* Most hosted files require paid access.
+
 </details>
 
 ## Sports odds

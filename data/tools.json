@@ -8498,5 +8498,24 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "preddata-sdk",
+    "url": "https://github.com/sardaukardsb/preddata-sdk",
+    "section": "prediction_markets",
+    "category": "data-dataset",
+    "subcategory": "dataset",
+    "language": "Python",
+    "stars": 0,
+    "last_push": "2026-12-29",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "The Python client reads prediction market data from Parquet. It can replay local book updates. The catalog reports file sizes before download.",
+    "good_at": "Checking historical quotes for one outcome token.",
+    "limitations": "Most hosted files require paid access.",
+    "sources": [
+      "https://github.com/sardaukardsb/preddata-sdk",
+      "https://sardaukar.ai/docs/orderbook-replay/"
+    ]
   }
 ]
