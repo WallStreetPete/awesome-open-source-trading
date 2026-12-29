@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -17,7 +17,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 
 - 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
-- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
+- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 84 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
 - 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
@@ -466,6 +466,7 @@ markets” libraries (**pmxt**, **dr-manhattan**) now fill the gap.
 | [**polyledger**](https://github.com/nahrek/polyledger) | 623 | Python | 🟢 | Simple, portable SQL-queryable Polymarket dataset (single DuckDB file) built via a resumable indexer. |
 | [**prediction-market-mcp**](https://github.com/JamesANZ/prediction-market-mcp) | 36 | TypeScript | 🟢 | Simple unified read-only data access across three major venues (Polymarket, PredictIt, Kalshi) for MCP clients. |
 | [**Prediction-Markets-Data (arbbets)**](https://github.com/arbbets/Prediction-Markets-Data) | 7 | unknown | 🟢 | Rare single tool spanning four venues including the less-covered PredictIt and Limitless Exchange. |
+| [**preddata-sdk**](https://github.com/sardaukardsb/preddata-sdk) | 0 | Python | 🟢 | Checking historical quotes for one outcome token. |
 
 ### Sports odds
 
