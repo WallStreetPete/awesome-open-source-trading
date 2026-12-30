@@ -262,6 +262,12 @@ AxonX is an open-source quantitative research harness with plugin-based tasks an
 ✅ *Good at:* Giving researchers and external AI agents a shared interface for running and inspecting quantitative research experiments with traceable artifacts.  
 ⚠️ *Limitations:* Early-stage project without established external adoption; market-data downloads in the Alpha158 demo require a Tushare token, and model-backed agents require separate model configuration.
 
+**[FinHot MCP](https://github.com/wangdada8208/finhot-mcp)** · Python/TypeScript · ★ 0 · last push 2026-12-30  
+FinHot is a hosted, read-only MCP server that serves bilingual China and global finance news, trending stories, and briefs through 8 tools: latest news, search, topics, hot topics, story detail, and daily/weekly/monthly structured briefs. The open-source repository ships the TypeScript client and integration examples, and no API key, signup or authentication is required.
+
+✅ *Good at:* Zero-auth, zero-install access to bilingual China and global news for AI agents, including daily/weekly/monthly structured briefs.  
+⚠️ *Limitations:* It reports news and trends, not real-time quotes or trading data, and it is a hosted service rather than a local stdio server.
+
 </details>
 
 ## Benchmarks
