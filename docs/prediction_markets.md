@@ -80,6 +80,12 @@ A spec-first, actively developed Python SDK claiming near-complete coverage of t
 ✅ *Good at:* Broadest documented REST + websocket endpoint coverage of any community Kalshi client, generated from the official spec.  
 ⚠️ *Limitations:* Very new/low-star project; unofficial and unproven in production at scale.
 
+**[kalshi-fees](https://github.com/Div770770/kalshi-fees)** · Python · ★ 0 · last push 2026-11-10  
+A small Python package with no dependencies that computes Kalshi taker and maker fees, the break-even chance after the fee, and Kelly sizing in exact integer arithmetic. It follows Kalshi's documented fee rounding, including fractional contracts. A second script reads Kalshi's public series endpoint and lists which series charge a maker fee, with a dated CSV in the repo. It also covers Polymarket US taker fees by volume tier and ships an MCP server.
+
+✅ *Good at:* Exact Kalshi fee and break-even math, and checking which Kalshi series charge a fee on resting orders.  
+⚠️ *Limitations:* Fee math only, with no order placement or market data client; the maker-fee CSV is a snapshot from November 9, 2026.
+
 </details>
 
 ## Polymarket

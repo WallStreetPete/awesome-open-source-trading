@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -17,7 +17,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 
 - 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
-- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
+- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 84 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
 - 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
@@ -386,6 +386,7 @@ markets” libraries (**pmxt**, **dr-manhattan**) now fill the gap.
 | [**kalshi-rs**](https://github.com/arvchahal/kalshi-rs) | 36 | Rust | 🟢 | Wide endpoint coverage in Rust with websocket support for building fast, memory-safe Kalshi bots. |
 | [**aiokalshi**](https://github.com/the-odds-company/aiokalshi) | 20 | Python | 🟢 | Async-first design for concurrent multi-market Kalshi bots. |
 | [**kalshi-python-sdk (TexasCoding)**](https://github.com/TexasCoding/kalshi-python-sdk) | 6 | Python | 🟢 | Broadest documented REST + websocket endpoint coverage of any community Kalshi client, generated from the official spec. |
+| [**kalshi-fees**](https://github.com/Div770770/kalshi-fees) | 0 | Python | 🟢 | Exact Kalshi fee and break-even math, and checking which Kalshi series charge a fee on resting orders. |
 
 ### Polymarket
 
