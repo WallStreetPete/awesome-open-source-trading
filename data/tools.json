@@ -8252,6 +8252,24 @@
     ]
   },
   {
+    "name": "kalshi-fees",
+    "url": "https://github.com/Div770770/kalshi-fees",
+    "section": "prediction_markets",
+    "category": "kalshi",
+    "subcategory": "fee-calculator",
+    "language": "Python",
+    "stars": 0,
+    "last_push": "2026-11-10",
+    "license": "MIT",
+    "maintained": "active",
+    "explainer": "A small Python package with no dependencies that computes Kalshi taker and maker fees, the break-even chance after the fee, and Kelly sizing in exact integer arithmetic. It follows Kalshi's documented fee rounding, including fractional contracts. A second script reads Kalshi's public series endpoint and lists which series charge a maker fee, with a dated CSV in the repo. It also covers Polymarket US taker fees by volume tier and ships an MCP server.",
+    "good_at": "Exact Kalshi fee and break-even math, and checking which Kalshi series charge a fee on resting orders.",
+    "limitations": "Fee math only, with no order placement or market data client; the maker-fee CSV is a snapshot from November 9, 2026.",
+    "sources": [
+      "https://github.com/Div770770/kalshi-fees"
+    ]
+  },
+  {
     "name": "limitless-cli",
     "url": "https://github.com/limitless-labs-group/limitless-cli",
     "section": "prediction_markets",
