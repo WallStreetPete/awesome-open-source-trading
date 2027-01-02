@@ -5,7 +5,7 @@
 **A curated map of open-source trading software and recent quant strategy research:**  
 backtesting · live execution · Interactive Brokers · Kalshi & Polymarket · options & greeks · AI agents · fundamentals & data
 
-![projects](https://img.shields.io/badge/projects-467-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
+![projects](https://img.shields.io/badge/projects-468-2ea44f) ![papers](https://img.shields.io/badge/papers-113-8a2be2) ![baseline snapshot](https://img.shields.io/badge/baseline_snapshot-September%202026-blue) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)
 
 </div>
 
@@ -17,7 +17,7 @@ Every project has a short explainer, what it is good at, and its limitations. Ev
 
 - 🧪 [Backtesting & quant research](#backtesting--quant-research) — 110 projects
 - ⚡ [Live trading, execution & brokers](#live-trading-execution--brokers) — 71 projects
-- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 83 projects
+- 🎯 [Prediction markets (Kalshi, Polymarket & more)](#prediction-markets-kalshi-polymarket--more) — 84 projects
 - 📐 [Options, greeks & volatility](#options-greeks--volatility) — 67 projects
 - 🤖 [AI, agents & machine learning](#ai-agents--machine-learning) — 63 projects
 - 📊 [Fundamentals, market data & alternative data](#fundamentals-market-data--alternative-data) — 73 projects
@@ -499,6 +499,7 @@ markets” libraries (**pmxt**, **dr-manhattan**) now fill the gap.
 | [**limitless-exchange-ts-sdk**](https://github.com/limitless-labs-group/limitless-exchange-ts-sdk) | 7 | TypeScript | 🟢 | Type-safe, officially-org-published access to Limitless's CLOB and NegRisk market types. |
 | [**limitless-cli**](https://github.com/limitless-labs-group/limitless-cli) | 6 | Rust | 🟢 | Direct terminal-based order placement and portfolio management for Limitless without writing custom integration code. |
 | [**Drift-BET**](https://github.com/HarrierOnChain/Drift-BET) | 0 | Rust | 🟢 | Rare dedicated coverage of Drift Protocol's Solana-native BET prediction markets, an otherwise sparsely-tooled venue. |
+| [**Bot Core**](https://github.com/JNabsRepo/botcore) | 0 | Rust | 🟢 | Checking which reports count under a prediction market’s rules when two sources disagree or one issues a correction. |
 
 [⬆ back to top](#contents)
 
