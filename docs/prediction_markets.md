@@ -530,4 +530,10 @@ A trading bot for Drift Protocol's BET prediction-market product on Solana, impl
 ✅ *Good at:* Rare dedicated coverage of Drift Protocol's Solana-native BET prediction markets, an otherwise sparsely-tooled venue.  
 ⚠️ *Limitations:* Zero community adoption signal (no stars) and Drift BET itself is a newer, lower-liquidity product than Kalshi/Polymarket.
 
+**[Bot Core](https://github.com/JNabsRepo/botcore)** · Rust · ★ 0 · last push 2026-12-30  
+Bot Core checks a prediction market’s rule against reports you enter. You specify the source and the condition for a Yes, then enter what each source reported. It returns YES, NO, WAIT or REVIEW and shows which reports counted. The free Rust program runs in a browser or on Windows, Mac and Linux without an account or API key.
+
+✅ *Good at:* Checking which reports count under a prediction market’s rules when two sources disagree or one issues a correction.  
+⚠️ *Limitations:* It works only with reports you enter and never fetches data or places orders.
+
 </details>
