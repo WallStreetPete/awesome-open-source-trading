@@ -8498,5 +8498,23 @@
       "https://github.com/sieblyio/bybit-api",
       "https://sieblyio.github.io/docs/"
     ]
+  },
+  {
+    "name": "Bot Core",
+    "url": "https://github.com/JNabsRepo/botcore",
+    "section": "prediction_markets",
+    "category": "other",
+    "subcategory": "rule-checking",
+    "language": "Rust",
+    "stars": 0,
+    "last_push": "2026-12-30",
+    "license": "Apache-2.0",
+    "maintained": "active",
+    "explainer": "Bot Core checks a prediction market’s rule against reports you enter. You specify the source and the condition for a Yes, then enter what each source reported. It returns YES, NO, WAIT or REVIEW and shows which reports counted. The free Rust program runs in a browser or on Windows, Mac and Linux without an account or API key.",
+    "good_at": "Checking which reports count under a prediction market’s rules when two sources disagree or one issues a correction.",
+    "limitations": "It works only with reports you enter and never fetches data or places orders.",
+    "sources": [
+      "https://github.com/JNabsRepo/botcore"
+    ]
   }
 ]
